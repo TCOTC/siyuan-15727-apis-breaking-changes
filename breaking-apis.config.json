@@ -1,0 +1,45 @@
+{
+  "issue": "https://github.com/siyuan-note/siyuan/issues/15727",
+  "ossBase": "https://oss.b3logfile.com/package/",
+  "rules": [
+    {
+      "id": "system-reloadUI",
+      "note": "移除 `/api/system/reloadUI`。请使用 `/api/ui/reloadUI`",
+      "regexSource": "/api/system/reloadUI|api/system/reloadUI|['\"]\\/api\\/system\\/reloadUI"
+    },
+    {
+      "id": "refreshFiletree",
+      "note": "移除 `/api/filetree/refreshFiletree`。请使用 `/api/system/rebuildDataIndex`",
+      "regexSource": "refreshFiletree"
+    },
+    {
+      "id": "av-setAttributeViewBlockAttr-rowID",
+      "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+      "regexSource": "setAttributeViewBlockAttr"
+    },
+    {
+      "id": "av-batchSetAttributeViewBlockAttrs-rowID",
+      "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+      "regexSource": "batchSetAttributeViewBlockAttrs"
+    },
+    {
+      "id": "searchAttributeViewNonRelationKey",
+      "note": "移除 `/api/av/searchAttributeViewNonRelationKey`。请使用 `/api/av/getAttributeViewKeysByAvID` 并在客户端实现过滤逻辑",
+      "regexSource": "searchAttributeViewNonRelationKey"
+    },
+    {
+      "id": "storage-setLocalStorage",
+      "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+      "regexSource": "/api/storage/setLocalStorage(?!Val)|api/storage/setLocalStorage(?!Val)|['\"]\\/api\\/storage\\/setLocalStorage['\"]"
+    },
+    {
+      "id": "attr-resetBlockAttrs",
+      "note": "移除 `/api/attr/resetBlockAttrs`。请配合使用 `/api/attr/setBlockAttrs` 与 `/api/attr/getBlockAttrs`。",
+      "regexSource": "resetBlockAttrs"
+    }
+  ],
+  "rowIDFollowUp": {
+    "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+    "regexSource": "\\browID\\b"
+  }
+}

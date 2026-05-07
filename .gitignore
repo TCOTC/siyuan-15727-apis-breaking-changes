@@ -1,0 +1,15 @@
+node_modules/
+
+# OSS 集市 package.zip（pnpm run fetch）
+package-zips/
+
+# 解压后的集市包（pnpm run scan）
+extracted/
+
+# GitHub 源码归档与 download-manifest（pnpm run sources）
+sources/
+
+# pnpm run report:verified 写入的 GitHub owner 缓存
+github-owner-cache.json
+
+pnpm-lock.yaml

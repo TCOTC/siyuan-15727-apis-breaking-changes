@@ -1,0 +1,435 @@
+{
+  "issue": "https://github.com/siyuan-note/siyuan/issues/15727",
+  "packages": [
+    {
+      "repoUrl": "InEase/siyuan-attributes-panel@48ece4f7268620e49bb2254794e662c099d4d74c",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 98,
+          "reason": "属性视图/数据库业务代码中的行 ID",
+          "snippet": "const { cellID, keyID, rowID, name, value, type, options } = targetField"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 139,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "\"/api/av/setAttributeViewBlockAttr\","
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 144,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "\"rowID\": rowID,"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 159,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "\"/api/av/setAttributeViewBlockAttr\","
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 164,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "\"rowID\": rowID,"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 177,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "\"/api/av/setAttributeViewBlockAttr\","
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 182,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "\"rowID\": rowID,"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 204,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "\"/api/av/setAttributeViewBlockAttr\","
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 209,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "\"rowID\": rowID,"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 235,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "\"/api/av/setAttributeViewBlockAttr\","
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/components/DbRow.vue",
+          "line": 240,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "\"rowID\": rowID,"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Lizhen0628/siyuan-ai@3a18996dab692257f984996683b0b978b38c2685",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 6,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        }
+      ]
+    },
+    {
+      "repoUrl": "lk251066/siyuan-copilot-codex@0cd011626c54069fafcaae63b82315bf631c634b",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "mcp/siyuan-mcp/index.cjs",
+          "line": 1487,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "return await siyuanFetch('/api/av/setAttributeViewBlockAttr', { avID, keyID, itemID, value });"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "mcp/siyuan-mcp/index.cjs",
+          "line": 1494,
+          "reason": "仅函数引用或 import",
+          "snippet": "return await siyuanFetch('/api/av/batchSetAttributeViewBlockAttrs', { avID, values });"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/api.ts",
+          "line": 747,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "* @param itemID 行ID (v3.3.1+使用itemID，之前版本使用rowID)"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api.ts",
+          "line": 750,
+          "reason": "仅为函数名或 import，未构造 rowID 载荷",
+          "snippet": "export async function setAttributeViewBlockAttr(avID: string, keyID: string, itemID: string, value: any): Promise<any> {"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/api.ts",
+          "line": 757,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "let url = '/api/av/setAttributeViewBlockAttr';"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": true,
+          "file": "src/api.ts",
+          "line": 766,
+          "reason": "批量接口相关代码仍出现 rowID 字段",
+          "snippet": "export async function batchSetAttributeViewBlockAttrs(avID: string, values: Array<{ keyID: string, rowID: string, value: any }>): Promise<any> {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/api.ts",
+          "line": 766,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "export async function batchSetAttributeViewBlockAttrs(avID: string, values: Array<{ keyID: string, rowID: string, value: any }>): Promise<any> {"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "src/api.ts",
+          "line": 771,
+          "reason": "仅函数引用或 import",
+          "snippet": "let url = '/api/av/batchSetAttributeViewBlockAttrs';"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 30,
+          "reason": "仅为函数名或 import，未构造 rowID 载荷",
+          "snippet": "setAttributeViewBlockAttr,"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 31,
+          "reason": "仅函数引用或 import",
+          "snippet": "batchSetAttributeViewBlockAttrs,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 966,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "- rowID: 行ID"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 981,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "\"rowID\": \"20250716235124-6qqlnpw\","
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 986,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "\"rowID\": \"20250716235124-6qqlnpw\","
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 1699,
+          "reason": "仅为函数名或 import，未构造 rowID 载荷",
+          "snippet": "const result = await setAttributeViewBlockAttr(avID, keyID, itemID, value);"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 1708,
+          "reason": "仅函数引用或 import",
+          "snippet": "const result = await batchSetAttributeViewBlockAttrs(avID, values);"
+        }
+      ]
+    },
+    {
+      "repoUrl": "loonghfut/siyuan-database-display@3432878abe41b4511cd1b1031e426573056db64e",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_interface.ts",
+          "line": 440,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "setCell(keyName: string, rowID: string, value: setAttributeViewValue): Promise<SetAttributeViewBlockAttrResponse>;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_interface.ts",
+          "line": 444,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "rowID: string;"
+        },
+        {
+          "ruleId": "searchAttributeViewNonRelationKey",
+          "confirmed": true,
+          "file": "src/db_pro.ts",
+          "line": 425,
+          "reason": "调用已移除的 searchAttributeViewNonRelationKey",
+          "snippet": "return await this.request('searchAttributeViewNonRelationKey', { avID, keyword });"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 586,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "* @param rowID - 行ID"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 603,
+          "reason": "仅为函数名或 import，未构造 rowID 载荷",
+          "snippet": "return await this.request('setAttributeViewBlockAttr', { avID, keyID: key.id, itemID, value });"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 832,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "rowID?: string; // itemID"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 833,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "blockID?: string; // 若提供且 rowID 缺失则自动映射"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 842,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "updates.filter(u => !u.rowID && u.blockID).map(u => u.blockID as string)"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 852,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "let { rowID } = update;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 853,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "if (!rowID && update.blockID) {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 854,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "rowID = blockToItem[update.blockID];"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 856,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "if (!update.keyName || !rowID) {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 857,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "throw new Error('每个更新项必须包含keyName且需提供 rowID 或 blockID');"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 863,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "itemID: rowID,"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 869,
+          "reason": "仅函数引用或 import",
+          "snippet": "return await this.request('batchSetAttributeViewBlockAttrs', {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 884,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "rowID?: string;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 892,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "updates.filter(u => !u.rowID && u.blockID).map(u => u.blockID as string)"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 902,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "let rowID = update.rowID;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 903,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "if (!rowID && update.blockID) {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 904,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "rowID = blockToItem[update.blockID];"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 906,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "const result = await this.setBlockAttribute(avID, update.keyName, rowID, update.value, update.blockID);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/db_pro.ts",
+          "line": 1036,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "rowID?: string;"
+        }
+      ]
+    },
+    {
+      "repoUrl": "LunaNorth/siyuan-deco@f6bb5e5ace132fdb77d3c063bc5f9051042bca40",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "attr-resetBlockAttrs",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 4377,
+          "reason": "构建产物含 resetBlockAttrs，对应已移除的 /api/attr/resetBlockAttrs",
+          "snippet": "const resetResult = await this.callSiyuanAPI('/api/attr/resetBlockAttrs', {"
+        }
+      ]
+    }
+  ]
+}

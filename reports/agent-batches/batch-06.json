@@ -1,0 +1,135 @@
+{
+  "batchIndex": 6,
+  "batchCount": 7,
+  "packagesInBatch": 5,
+  "tasks": [
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-inbox@b29aef3b4eb9557b1047300ef5a0b4c1b8c6cd42",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-inbox__b29aef3",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-inbox__b29aef3\\siyuan-plugin-inbox-b29aef3b4eb9557b1047300ef5a0b4c1b8c6cd42",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-inbox__b29aef3",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "assets/inbox-aHbzAbC0.js",
+          "line": 39,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "index.js",
+          "line": 15,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-jupyter-client@4a93ba6a384162b79e520871f776702346b7d8d8",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-jupyter-client__4a93ba6",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-jupyter-client__4a93ba6\\siyuan-plugin-jupyter-client-4a93ba6a384162b79e520871f776702346b7d8d8",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-jupyter-client__4a93ba6",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 281,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "workers/jupyter.js",
+          "line": 2973,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-keepass@361f318cd2cb89f25fee2f42e318aadc8d9c0bdb",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-keepass__361f318",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-keepass__361f318\\siyuan-plugin-keepass-361f318cd2cb89f25fee2f42e318aadc8d9c0bdb",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-keepass__361f318",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "keeweb/plugins/siyuan/plugin.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-monaco-editor@f1f3beabe29993fdb061f097788483bf009afdf5",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-monaco-editor__f1f3bea",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-monaco-editor__f1f3bea\\siyuan-plugin-monaco-editor-f1f3beabe29993fdb061f097788483bf009afdf5",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-monaco-editor__f1f3bea",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "assets/vditor-CIzTyJV1.js",
+          "line": 279,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "index.js",
+          "line": 5211,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-typewriter@cbc6ec85d42567ad5db1df67007f669ba478a339",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-typewriter__cbc6ec8",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-typewriter__cbc6ec8\\siyuan-plugin-typewriter-cbc6ec85d42567ad5db1df67007f669ba478a339",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-typewriter__cbc6ec8",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    }
+  ]
+}

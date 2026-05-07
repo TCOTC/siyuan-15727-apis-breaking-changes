@@ -1,0 +1,23 @@
+{
+  "name": "apis-breaking-changes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-stage-packages.mjs",
+    "scan": "node scripts/scan-breaking-apis.mjs",
+    "sources": "node scripts/download-sources.mjs",
+    "sources:scan": "node scripts/scan-sources.mjs",
+    "sources:export-tasks": "node scripts/export-subagent-input.mjs",
+    "report:verified": "node scripts/generate-verified-report.mjs",
+    "merge:agent": "node scripts/merge-agent-batch-outputs.mjs",
+    "report:from-agents": "node scripts/merge-agent-batch-outputs.mjs && node scripts/generate-verified-report.mjs",
+    "report": "node scripts/report-match-context.mjs",
+    "report:matrix": "node scripts/generate-matrix-report.mjs",
+    "missing": "node scripts/find-missing-extracted.mjs",
+    "pipeline": "node scripts/run-pipeline.mjs"
+  },
+  "dependencies": {
+    "unzipper": "^0.12.3"
+  }
+}

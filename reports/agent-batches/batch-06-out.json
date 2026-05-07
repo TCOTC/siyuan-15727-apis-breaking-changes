@@ -1,0 +1,107 @@
+{
+  "issue": "https://github.com/siyuan-note/siyuan/issues/15727",
+  "packages": [
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-inbox@b29aef3b4eb9557b1047300ef5a0b4c1b8c6cd42",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "assets/inbox-aHbzAbC0.js",
+          "line": 39,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        },
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 15,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-jupyter-client@4a93ba6a384162b79e520871f776702346b7d8d8",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 281,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        },
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "workers/jupyter.js",
+          "line": 2973,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": "setLocalStorage: { pathname: \"/api/storage/setLocalStorage\", method: \"POST\" },"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-keepass@361f318cd2cb89f25fee2f42e318aadc8d9c0bdb",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 5,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        },
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "keeweb/plugins/siyuan/plugin.js",
+          "line": 5,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-monaco-editor@f1f3beabe29993fdb061f097788483bf009afdf5",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "assets/vditor-CIzTyJV1.js",
+          "line": 279,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        },
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 5211,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-typewriter@cbc6ec85d42567ad5db1df67007f669ba478a339",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 6,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        }
+      ]
+    }
+  ]
+}

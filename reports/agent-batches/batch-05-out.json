@@ -1,0 +1,1283 @@
+{
+  "issue": "https://github.com/siyuan-note/siyuan/issues/15727",
+  "packages": [
+    {
+      "repoUrl": "xueweizhong/siyuan-plugin-kanban-archiver@52a9db72baef252830fe5fbfd18864dacfa6497d",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/api.ts",
+          "line": 706,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "* @param itemID 行ID (v3.3.1+使用itemID，之前版本使用rowID)"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api.ts",
+          "line": 709,
+          "reason": "仅为函数名或 import，未构造 rowID 载荷",
+          "snippet": "export async function setAttributeViewBlockAttr(avID: string, keyID: string, itemID: string, value: any): Promise<any> {"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/api.ts",
+          "line": 716,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "let url = '/api/av/setAttributeViewBlockAttr';"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": true,
+          "file": "src/api.ts",
+          "line": 725,
+          "reason": "批量接口相关代码仍出现 rowID 字段",
+          "snippet": "export async function batchSetAttributeViewBlockAttrs(avID: string, values: Array<{ keyID: string, rowID: string, value: any }>): Promise<any> {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/api.ts",
+          "line": 725,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "export async function batchSetAttributeViewBlockAttrs(avID: string, values: Array<{ keyID: string, rowID: string, value: any }>): Promise<any> {"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "src/api.ts",
+          "line": 730,
+          "reason": "仅函数引用或 import",
+          "snippet": "let url = '/api/av/batchSetAttributeViewBlockAttrs';"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api/kanban.ts",
+          "line": 1,
+          "reason": "仅为函数名或 import，未构造 rowID 载荷",
+          "snippet": "import { sql, getAttributeViewKeysByAvID, renderAttributeView, setAttributeViewBlockAttr, pushMsg, pushErrMsg } from \"../api\";"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api/kanban.ts",
+          "line": 135,
+          "reason": "仅为函数名或 import，未构造 rowID 载荷",
+          "snippet": "await setAttributeViewBlockAttr(avId, statusKey.id, row.id, newValue);"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api/kanban.ts",
+          "line": 202,
+          "reason": "仅为函数名或 import，未构造 rowID 载荷",
+          "snippet": "await setAttributeViewBlockAttr(avId, statusKey.id, id, newValue);"
+        }
+      ]
+    },
+    {
+      "repoUrl": "yangmingyuan380/siyuan-plugin-task-management@096c43673f102f4ad386794324b973115e7d10ef",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/services/databaseService.ts",
+          "line": 390,
+          "reason": "属性视图/数据库业务代码中的行 ID",
+          "snippet": "rowID: rowId,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/services/databaseService.ts",
+          "line": 451,
+          "reason": "属性视图/数据库业务代码中的行 ID",
+          "snippet": "rowID: rowId,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/services/databaseService.ts",
+          "line": 484,
+          "reason": "属性视图/数据库业务代码中的行 ID",
+          "snippet": "rowID: rowId,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/services/databaseService.ts",
+          "line": 513,
+          "reason": "属性视图/数据库业务代码中的行 ID",
+          "snippet": "rowID: rowId,"
+        }
+      ]
+    },
+    {
+      "repoUrl": "yangtaihong59/siyuan-plugins-mcp-sisyphus@cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "scripts/analyze-description-tokens.ts",
+          "line": 159,
+          "reason": "脚本内 MCP 文档说明文本",
+          "snippet": "briefly after insertion and only reports success when each source blockID resolves to exactly one writable rowID. Optional blockID/viewID/groupID/previousID refine the insertion target."
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "scripts/analyze-description-tokens.ts",
+          "line": 163,
+          "reason": "脚本内 MCP 文档说明文本",
+          "snippet": "set_cells: Use avID plus either top-level rowID + columnID + valueType for one cell or cells[] for multiple cells. Each cell requires rowID + columnID + valueType and the matching typed field. MCP rejects cell value IDs "
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 103,
+          "reason": "封装层入参已改为 itemID，非 rowID",
+          "snippet": "export async function setAttributeViewBlockAttr("
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 112,
+          "reason": "封装层入参已改为 itemID，非 rowID",
+          "snippet": "return client.request<{ value: unknown }>('/api/av/setAttributeViewBlockAttr', payload);"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 115,
+          "reason": "batch 封装仅传 avID+values，无 rowID 顶层参数",
+          "snippet": "export async function batchSetAttributeViewBlockAttrs("
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 120,
+          "reason": "batch 封装仅传 avID+values，无 rowID 顶层参数",
+          "snippet": "return client.request<null>('/api/av/batchSetAttributeViewBlockAttrs', { avID, values });"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/core/help.ts",
+          "line": 63,
+          "reason": "帮助文案或类型定义，非直接内核请求",
+          "snippet": "'For cell writes, rowID must be the database row item ID stored in each AV value\\'s blockID field. The value id field is only the cell value ID, and block.id is the original bound source block ID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/core/help.ts",
+          "line": 167,
+          "reason": "帮助文案或类型定义，非直接内核请求",
+          "snippet": "aults. MCP polls briefly after insertion and only reports success when each new row resolves to a writable rowID. To add initial non-primary-key cell values, follow add_rows with av(action=\"set_cells\", avID, cells=[{rowI"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/core/help.ts",
+          "line": 171,
+          "reason": "帮助文案或类型定义，非直接内核请求",
+          "snippet": "set_cells: 'Use avID + cells[]. Each item requires rowID + columnID + valueType and its matching typed field. For a single-cell write, pass rowID + columnID + valueType directly. rowID must be the AV row item ID stored i"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/core/types.ts",
+          "line": 671,
+          "reason": "帮助文案或类型定义，非直接内核请求",
+          "snippet": "rowID: z.string().describe(\"Row item ID\"),"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/core/types.ts",
+          "line": 763,
+          "reason": "帮助文案或类型定义，非直接内核请求",
+          "snippet": "rowID: z.string().optional().describe(\"Single-cell row item ID\"),"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/core/types.ts",
+          "line": 768,
+          "reason": "帮助文案或类型定义，非直接内核请求",
+          "snippet": "const hasSingle = typeof value.rowID === \"string\" || typeof value.columnID === \"string\" || typeof value.valueType === \"string\";"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/core/types.ts",
+          "line": 780,
+          "reason": "帮助文案或类型定义，非直接内核请求",
+          "snippet": "if (!value.rowID) {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/core/types.ts",
+          "line": 781,
+          "reason": "帮助文案或类型定义，非直接内核请求",
+          "snippet": "ctx.addIssue({ code: z.ZodIssueCode.custom, message: \"rowID is required for single-cell set_cells calls.\", path: [\"rowID\"] });"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 56,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID?: string;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 69,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rows: Array<{ blockID?: string; primaryKeyText?: string; rowID?: string; rowIDs?: string[]; status?: 'resolved' | 'missing' | 'ambiguous' }>;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 148,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "return getStringField(value, ['blockID', 'itemId', 'itemID', 'rowID'])"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 180,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "const rowID = extractRowIdFromValue(value);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 181,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "if (!rowID) return;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 183,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "let row = rowsById.get(rowID);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 185,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "row = { rowID, valueIDs: [] };"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 186,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowsById.set(rowID, row);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 197,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "const rows = rowsInOrder.filter((row) => row.rowID || row.sourceBlockID || row.valueIDs.length > 0);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 203,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "if (row.rowID) rowIDs.add(row.rowID);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 204,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "if (row.sourceBlockID && row.rowID) {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 206,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "if (!matches.includes(row.rowID)) {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 207,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "matches.push(row.rowID);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 211,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "if (!row.rowID) continue;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 214,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "if (!matches.includes(row.rowID)) {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 215,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "matches.push(row.rowID);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 266,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "on=\"add_rows\") or wait briefly and re-read the database. Only call set_cells after add_rows returns rows[].rowID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 278,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "return { blockID, rowID: matchedRowIDs[0] };"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 286,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": ".filter((row) => !('rowID' in row))"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 293,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rows: Array<{ primaryKeyText: string; rowID: string }>,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 296,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowLookup.rowIDs.has(row.rowID)"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 302,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": ".map((row) => row.rowID);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 310,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "detachedRows: Array<{ primaryKeyText: string; rowID: string }> = [],"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 318,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "unresolvedRowIDs: detachedRows.map((row) => row.rowID),"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 348,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "): { ok: true; rowID: string } | { ok: false; result: ToolResult } {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 350,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "return { ok: true, rowID: requestedRowID };"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 359,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "message: `rowID \"${requestedRowID}\" is a cell value ID in attribute view \"${avID}\", not the database row item ID.`,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 361,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: requestedRowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 365,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "hint: 'Use the AV row item ID stored in each value.blockID, or the rowID returned by av(action=\"add_rows\"). Do not reuse value.id from set_cells responses as rowID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 375,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "message: `rowID \"${requestedRowID}\" matches multiple cell value records in attribute view \"${avID}\". Pass a concrete row item ID instead.`,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 377,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: requestedRowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 392,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "message: `rowID \"${requestedRowID}\" is a source block ID in attribute view \"${avID}\". Use the row item ID instead.`,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 394,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: requestedRowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 398,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "hint: 'Use the row item ID stored in value.blockID, or the rowID returned by av(action=\"add_rows\"). The source block ID lives in block.id and is not writable as rowID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 408,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "message: `rowID \"${requestedRowID}\" matches multiple rows in attribute view \"${avID}\". Pass a concrete row item ID instead of the source block ID.`,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 410,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: requestedRowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 423,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "message: `rowID \"${requestedRowID}\" is not a valid database row item ID in attribute view \"${avID}\". Pass the canonical row item ID stored in value.blockID.`,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 425,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: requestedRowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 427,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "hint: 'Use the rowID returned by av(action=\"add_rows\"), or inspect the block column in av(action=\"get\"): value.blockID is the writable row item ID, while value.id is only the cell value ID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 885,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: string,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 890,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "blockID: rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 970,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: row.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1182,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: generateSiYuanNodeId(),"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1190,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "itemID: row.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1213,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "...detachedRows.map((row) => row.rowID),"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1225,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "detachedRows.map((row) => ({ primaryKeyText: row.primaryKeyText, rowID: row.rowID })),"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1336,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: parsed.rowID!,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1358,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "const validatedRowID = validateRowIdForAv(parsed.avID, 'set_cells', rowLookup, item.rowID, isSingleCellCall ? undefined : index);"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1366,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: validatedRowID.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1367,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "data: buildStrongCellValue(item.columnID, validatedRowID.rowID, item),"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1377,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: item.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1386,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "rowID: validatedRowID.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/av/handlers.ts",
+          "line": 1387,
+          "reason": "MCP AV 处理器解析并使用 rowID 定位行以调用内核接口",
+          "snippet": "data: buildStrongCellValue(item.columnID, validatedRowID.rowID, item),"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/tools/av/index.ts",
+          "line": 36,
+          "reason": "工具导出入口",
+          "snippet": "nt('set_cells', AvSetCellsSchema, 'Set one or more cell values in a database. Provide cells/items, or pass rowID + columnID + valueType for a single-cell write.'),"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 31,
+          "reason": "测试 mock 或重置，非生产请求体",
+          "snippet": "setAttributeViewBlockAttr: vi.fn(),"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 32,
+          "reason": "仅函数引用或 import",
+          "snippet": "batchSetAttributeViewBlockAttrs: vi.fn(),"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 79,
+          "reason": "仅函数引用或 import",
+          "snippet": "vi.mocked(avApi.batchSetAttributeViewBlockAttrs).mockReset();"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 80,
+          "reason": "测试 mock 或重置，非生产请求体",
+          "snippet": "vi.mocked(avApi.setAttributeViewBlockAttr).mockReset();"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 183,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 194,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 212,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 235,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 248,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 267,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 291,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 303,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 321,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "it('rejects set_cells when rowID is a source block ID and suggests the row item ID', async () => {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 338,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'block-source',"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 344,
+          "reason": "测试 mock 或重置，非生产请求体",
+          "snippet": "expect(vi.mocked(avApi.setAttributeViewBlockAttr)).not.toHaveBeenCalled();"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 351,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "message: 'rowID \"block-source\" is a source block ID in attribute view \"av-1\". Use the row item ID instead.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 353,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'block-source',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 356,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "hint: 'Use the row item ID stored in value.blockID, or the rowID returned by av(action=\"add_rows\"). The source block ID lives in block.id and is not writable as rowID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 361,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "it('rejects set_cells when rowID is a cell value ID and suggests the row item ID', async () => {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 382,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'value-title-1',"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 388,
+          "reason": "测试 mock 或重置，非生产请求体",
+          "snippet": "expect(vi.mocked(avApi.setAttributeViewBlockAttr)).not.toHaveBeenCalled();"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 395,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "message: 'rowID \"value-title-1\" is a cell value ID in attribute view \"av-1\", not the database row item ID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 397,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'value-title-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 400,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "hint: 'Use the AV row item ID stored in each value.blockID, or the rowID returned by av(action=\"add_rows\"). Do not reuse value.id from set_cells responses as rowID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 432,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-2',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 442,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-2',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 456,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-2',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 486,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 497,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 509,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 533,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-1', sourceBlockID: 'block-1', valueIDs: ['val-1'] },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 601,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "it('resolves rows by canonical rowID even when column value order is misaligned', async () => {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 664,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-1', sourceBlockID: 'block-1', valueIDs: ['value-block-1', 'value-title-1', 'value-cover-1'] },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 665,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-2', sourceBlockID: 'block-2', valueIDs: ['value-block-2', 'value-title-2'] },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1170,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1183,
+          "reason": "测试 mock 或重置，非生产请求体",
+          "snippet": "expect(vi.mocked(avApi.setAttributeViewBlockAttr)).not.toHaveBeenCalled();"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1263,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-1', columnID: 'col-text', valueType: 'text', text: '早餐' },"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1273,
+          "reason": "仅函数引用或 import",
+          "snippet": "expect(vi.mocked(avApi.batchSetAttributeViewBlockAttrs)).not.toHaveBeenCalled();"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1354,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ blockID: 'block-a', rowID: 'row-a' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1355,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ blockID: 'block-b', rowID: 'row-b' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1421,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rows: [{ primaryKeyText: 'saaa', rowID: (addOperation?.srcs[0] as { itemID: string }).itemID }],"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1483,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rows: [{ blockID: 'block-new', rowID: 'row-new' }],"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1540,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "on=\"add_rows\") or wait briefly and re-read the database. Only call set_cells after add_rows returns rows[].rowID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1588,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "on=\"add_rows\") or wait briefly and re-read the database. Only call set_cells after add_rows returns rows[].rowID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1683,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-1', columnID: 'col-text', valueType: 'text', text: '早餐' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1684,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-2', columnID: 'col-check', valueType: 'checkbox', checked: true },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1694,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1706,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-2',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1752,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-1', columnID: 'col-text', valueType: 'text', text: '早餐' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1753,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-2', columnID: 'col-check', valueType: 'checkbox', checked: true },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1764,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1776,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-2',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1815,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-1', columnID: 'col-text', valueType: 'text', text: '早餐' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1816,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'block-2', columnID: 'col-check', valueType: 'checkbox', checked: true },"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1820,
+          "reason": "仅函数引用或 import",
+          "snippet": "expect(vi.mocked(avApi.batchSetAttributeViewBlockAttrs)).not.toHaveBeenCalled();"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1827,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "message: 'rowID \"block-2\" is a source block ID in attribute view \"av-1\". Use the row item ID instead.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1829,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'block-2',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1833,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "hint: 'Use the row item ID stored in value.blockID, or the rowID returned by av(action=\"add_rows\"). The source block ID lives in block.id and is not writable as rowID.',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 2710,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ rowID: 'row-stale', sourceBlockID: 'missing-row-block', valueIDs: ['value-stale'] },"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 57,
+          "reason": "测试 mock 或重置，非生产请求体",
+          "snippet": "setAttributeViewBlockAttr: vi.fn(),"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 58,
+          "reason": "仅函数引用或 import",
+          "snippet": "batchSetAttributeViewBlockAttrs: vi.fn(),"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 151,
+          "reason": "测试 mock 或重置，非生产请求体",
+          "snippet": "vi.mocked(avApi.setAttributeViewBlockAttr).mockReset();"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 177,
+          "reason": "测试 mock 或重置，非生产请求体",
+          "snippet": "vi.mocked(avApi.setAttributeViewBlockAttr).mockResolvedValue({ value: { type: 'text' } });"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 355,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 427,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "rowID: 'row-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 16,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "const value = { cells: [{ rowID: 'row-1' }] };"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 18,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "expect(formatIssuePath(['cells', 0, 'rowID'])).toBe('cells[0].rowID');"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 19,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "expect(getValueAtPath(value, ['cells', 0, 'rowID'])).toBe('row-1');"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 20,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "expect(getValueAtPath(value, ['cells', 1, 'rowID'])).toBeUndefined();"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 27,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "cells: z.array(z.object({ rowID: z.string() })),"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 29,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "const result = schema.safeParse({ cells: [{ rowID: 123 }], extra: true });"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 33,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "expect(formatZodIssues(result.error, { cells: [{ rowID: 123 }], extra: true })).toEqual(["
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 35,
+          "reason": "测试用例校验基于 rowID 的 AV 工具行为",
+          "snippet": "{ path: 'cells[0].rowID', message: 'cells[0].rowID has an invalid type.' },"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-custom-block@0b44cad3eee9ba9b171ec79aa7a791cb891d6e27",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 6,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-custom-fonts@698960959902f0a40fc3334f8f42f33ae6b082a5",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 6,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        }
+      ]
+    }
+  ]
+}

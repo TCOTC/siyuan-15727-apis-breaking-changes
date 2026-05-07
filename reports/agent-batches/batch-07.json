@@ -1,0 +1,115 @@
+{
+  "batchIndex": 7,
+  "batchCount": 7,
+  "packagesInBatch": 4,
+  "tasks": [
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-wakatime@20572b49bd184572571f4c58364b037a34638dd1",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-wakatime__20572b4",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-wakatime__20572b4\\siyuan-plugin-wakatime-20572b49bd184572571f4c58364b037a34638dd1",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-wakatime__20572b4",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 142,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "workers/wakatime.js",
+          "line": 3021,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-webview@ab5943973dfcea9d30f7abfab98ea33f2e28befd",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-webview__ab59439",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-webview__ab59439\\siyuan-plugin-webview-ab5943973dfcea9d30f7abfab98ea33f2e28befd",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-webview__ab59439",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "BryceAndJuly/Whiteboard@a649873020f7e0db26f168ca858fa00e8d883acc",
+      "typ": "widgets",
+      "slug": "BryceAndJuly__Whiteboard__a649873",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\widgets\\BryceAndJuly__Whiteboard__a649873\\Whiteboard-a649873020f7e0db26f168ca858fa00e8d883acc",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\widgets\\BryceAndJuly__Whiteboard__a649873",
+      "matchCount": 3,
+      "byRule": {
+        "rowID-keyword": 3
+      },
+      "matches": [
+        {
+          "file": "theme/config.js",
+          "line": 521,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "theme/config.js",
+          "line": 523,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "theme/config.js",
+          "line": 526,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "hito0512/DynamicTodo@80269ce5923cbe5319365cd56df93530db635573",
+      "typ": "widgets",
+      "slug": "hito0512__DynamicTodo__80269ce",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\widgets\\hito0512__DynamicTodo__80269ce\\DynamicTodo-80269ce5923cbe5319365cd56df93530db635573",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\widgets\\hito0512__DynamicTodo__80269ce",
+      "matchCount": 2,
+      "byRule": {
+        "refreshFiletree": 2
+      },
+      "matches": [
+        {
+          "file": "script/api.js",
+          "line": 1,
+          "ruleId": "refreshFiletree",
+          "note": "移除 /api/filetree/refreshFiletree",
+          "match": "refreshFiletree"
+        },
+        {
+          "file": "script/api.js",
+          "line": 1,
+          "ruleId": "refreshFiletree",
+          "note": "移除 /api/filetree/refreshFiletree",
+          "match": "refreshFiletree"
+        }
+      ]
+    }
+  ]
+}

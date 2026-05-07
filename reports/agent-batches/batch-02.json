@@ -1,0 +1,186 @@
+{
+  "batchIndex": 2,
+  "batchCount": 7,
+  "packagesInBatch": 5,
+  "tasks": [
+    {
+      "repoUrl": "Glaube-TY/siyuan-douban@6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702",
+      "typ": "plugins",
+      "slug": "Glaube-TY__siyuan-douban__6cc7cfe",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Glaube-TY__siyuan-douban__6cc7cfe\\siyuan-douban-6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Glaube-TY__siyuan-douban__6cc7cfe",
+      "matchCount": 6,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 3,
+        "rowID-keyword": 3
+      },
+      "matches": [
+        {
+          "file": "src/utils/bookHandling/bindBookToNote.ts",
+          "line": 21,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/utils/bookHandling/bindBookToNote.ts",
+          "line": 24,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 362,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 487,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 337,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 490,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "HaoCeans/siyuan-toolbar-customizer@1ac8676b34e3e96c58c32d3dbffc475388974d1f",
+      "typ": "plugins",
+      "slug": "HaoCeans__siyuan-toolbar-customizer__1ac8676",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\HaoCeans__siyuan-toolbar-customizer__1ac8676\\siyuan-toolbar-customizer-1ac8676b34e3e96c58c32d3dbffc475388974d1f",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\HaoCeans__siyuan-toolbar-customizer__1ac8676",
+      "matchCount": 3,
+      "byRule": {
+        "system-reloadUI": 3
+      },
+      "matches": [
+        {
+          "file": "src/index.ts",
+          "line": 432,
+          "ruleId": "system-reloadUI",
+          "note": "移除 /api/system/reloadUI，改用 /api/ui/reloadUI",
+          "match": "'/api/system/reloadUI"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 861,
+          "ruleId": "system-reloadUI",
+          "note": "移除 /api/system/reloadUI，改用 /api/ui/reloadUI",
+          "match": "'/api/system/reloadUI"
+        },
+        {
+          "file": "src/settings/desktop.ts",
+          "line": 747,
+          "ruleId": "system-reloadUI",
+          "note": "移除 /api/system/reloadUI，改用 /api/ui/reloadUI",
+          "match": "'/api/system/reloadUI"
+        }
+      ]
+    },
+    {
+      "repoUrl": "HowcanoeWang/siyuan-plugin-background-cover@3e383bb28c21b6427a70c61fedb220763427c4ef",
+      "typ": "plugins",
+      "slug": "HowcanoeWang__siyuan-plugin-background-cover__3e383bb",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\HowcanoeWang__siyuan-plugin-background-cover__3e383bb\\siyuan-plugin-background-cover-3e383bb28c21b6427a70c61fedb220763427c4ef",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\HowcanoeWang__siyuan-plugin-background-cover__3e383bb",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "src/utils/api.ts",
+          "line": 331,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "hqweay/siyuan-hqweay-go@190adb71d9e9366d63543a9d3c9db0c33bb2a47a",
+      "typ": "plugins",
+      "slug": "hqweay__siyuan-hqweay-go__190adb7",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\hqweay__siyuan-hqweay-go__190adb7\\siyuan-hqweay-go-190adb71d9e9366d63543a9d3c9db0c33bb2a47a",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\hqweay__siyuan-hqweay-go__190adb7",
+      "matchCount": 2,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 1,
+        "rowID-keyword": 1
+      },
+      "matches": [
+        {
+          "file": "src/myscripts/dbUtil.ts",
+          "line": 119,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/myscripts/dbUtil.ts",
+          "line": 102,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "IAliceBobI/sy-progressive-plugin@ff3c33143ede828471f3c99afd7eab9bd7175c9a",
+      "typ": "plugins",
+      "slug": "IAliceBobI__sy-progressive-plugin__ff3c331",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\IAliceBobI__sy-progressive-plugin__ff3c331\\sy-progressive-plugin-ff3c33143ede828471f3c99afd7eab9bd7175c9a",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\IAliceBobI__sy-progressive-plugin__ff3c331",
+      "matchCount": 4,
+      "byRule": {
+        "rowID-keyword": 4
+      },
+      "matches": [
+        {
+          "file": "sy-tomato-plugin/src/libs/gconst.ts",
+          "line": 212,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "sy-tomato-plugin/src/libs/utils.ts",
+          "line": 1749,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "sy-tomato-plugin/src/types/siyuan.d.ts",
+          "line": 612,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "sy-tomato-plugin/src/types/utils.d.ts",
+          "line": 560,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    }
+  ]
+}

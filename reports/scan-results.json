@@ -1,0 +1,2841 @@
+{
+  "extractedRoot": "D:\\CodeProjects\\apis-breaking-changes\\extracted",
+  "issue": "https://github.com/siyuan-note/siyuan/issues/15727",
+  "scannedPackages": 493,
+  "packagesWithHits": 47,
+  "totalHits": 286,
+  "byRule": {
+    "av-setAttributeViewBlockAttr-rowID": 21,
+    "av-batchSetAttributeViewBlockAttrs-rowID": 14,
+    "rowID-keyword": 205,
+    "storage-setLocalStorage": 31,
+    "refreshFiletree": 8,
+    "system-reloadUI": 5,
+    "searchAttributeViewNonRelationKey": 1,
+    "attr-resetBlockAttrs": 1
+  },
+  "packages": [
+    {
+      "typ": "plugins",
+      "slug": "Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92",
+      "repoUrl": "Achuan-2/siyuan-plugin-copilot@fda73dab399e8b60b476528f59779b488c5ccd92",
+      "matchCount": 11,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 2,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 2,
+        "rowID-keyword": 7
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 1,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 1692,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 1,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 1699,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 806,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 814,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 815,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 816,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 827,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 827,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Achuan-2__siyuan-plugin-copilot_fda73dab399e8b60b476528f59779b488c5ccd92\\index.js",
+          "line": 1702,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46",
+      "repoUrl": "AirParty/siyuan-plugin-niop-DataBaseTable@0cecc24224ff16930bc8bcc91cdac9d79ec90f46",
+      "matchCount": 18,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 2,
+        "rowID-keyword": 16
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 45,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 45,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 45,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 45,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 46,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 46,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable_0cecc24224ff16930bc8bcc91cdac9d79ec90f46\\index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "akkuman__siyuan-ext-importer_5e64ea23b074f4ec3dba96175b4b3c10bb84d57c",
+      "repoUrl": "akkuman/siyuan-ext-importer@5e64ea23b074f4ec3dba96175b4b3c10bb84d57c",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\akkuman__siyuan-ext-importer_5e64ea23b074f4ec3dba96175b4b3c10bb84d57c\\index.js",
+          "line": 17,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "byname4321__siyuan-plugin-note-to-website_5dd646f06b1a09ced6863a2a523b6f4747aa6144",
+      "repoUrl": "byname4321/siyuan-plugin-note-to-website@5dd646f06b1a09ced6863a2a523b6f4747aa6144",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\byname4321__siyuan-plugin-note-to-website_5dd646f06b1a09ced6863a2a523b6f4747aa6144\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "ebAobS__mymind_f18ce8d2ae4754850115aebb880aa0508d23b5b1",
+      "repoUrl": "ebAobS/mymind@f18ce8d2ae4754850115aebb880aa0508d23b5b1",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\ebAobS__mymind_f18ce8d2ae4754850115aebb880aa0508d23b5b1\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4",
+      "repoUrl": "famotime/siyuan-sou-easy@19726141d326c9bf26e8f61f3fd19a53553b4ea4",
+      "matchCount": 13,
+      "byRule": {
+        "rowID-keyword": 13
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\famotime__siyuan-sou-easy_19726141d326c9bf26e8f61f3fd19a53553b4ea4\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "FEUAZUR__notion-importer_a2490af9c164bc362ff3cc9c97bb95cbbc03c373",
+      "repoUrl": "FEUAZUR/notion-importer@a2490af9c164bc362ff3cc9c97bb95cbbc03c373",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\FEUAZUR__notion-importer_a2490af9c164bc362ff3cc9c97bb95cbbc03c373\\index.js",
+          "line": 7,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "frostime__sy-f-misc_0b61be5dcb8114d22f864606ed7f5b79e959998d",
+      "repoUrl": "frostime/sy-f-misc@0b61be5dcb8114d22f864606ed7f5b79e959998d",
+      "matchCount": 1,
+      "byRule": {
+        "refreshFiletree": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\frostime__sy-f-misc_0b61be5dcb8114d22f864606ed7f5b79e959998d\\index.js",
+          "line": 2255,
+          "ruleId": "refreshFiletree",
+          "note": "移除 `/api/filetree/refreshFiletree`。请使用 `/api/system/rebuildDataIndex`",
+          "match": "refreshFiletree"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "frostime__sy-run-js_25590d87274f3d922f59fc93a8309ecf3cb3fb56",
+      "repoUrl": "frostime/sy-run-js@25590d87274f3d922f59fc93a8309ecf3cb3fb56",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\frostime__sy-run-js_25590d87274f3d922f59fc93a8309ecf3cb3fb56\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Glaube-TY__siyuan-douban_6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702",
+      "repoUrl": "Glaube-TY/siyuan-douban@6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702",
+      "matchCount": 7,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 3,
+        "storage-setLocalStorage": 1,
+        "rowID-keyword": 3
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Glaube-TY__siyuan-douban_6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702\\index.js",
+          "line": 99,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Glaube-TY__siyuan-douban_6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702\\index.js",
+          "line": 156,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Glaube-TY__siyuan-douban_6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702\\index.js",
+          "line": 156,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Glaube-TY__siyuan-douban_6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702\\index.js",
+          "line": 184,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Glaube-TY__siyuan-douban_6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702\\index.js",
+          "line": 99,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Glaube-TY__siyuan-douban_6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702\\index.js",
+          "line": 156,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Glaube-TY__siyuan-douban_6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702\\index.js",
+          "line": 156,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "HaoCeans__siyuan-toolbar-customizer_1ac8676b34e3e96c58c32d3dbffc475388974d1f",
+      "repoUrl": "HaoCeans/siyuan-toolbar-customizer@1ac8676b34e3e96c58c32d3dbffc475388974d1f",
+      "matchCount": 3,
+      "byRule": {
+        "system-reloadUI": 3
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\HaoCeans__siyuan-toolbar-customizer_1ac8676b34e3e96c58c32d3dbffc475388974d1f\\index.js",
+          "line": 2573,
+          "ruleId": "system-reloadUI",
+          "note": "移除 `/api/system/reloadUI`。请使用 `/api/ui/reloadUI`",
+          "match": "\"/api/system/reloadUI"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\HaoCeans__siyuan-toolbar-customizer_1ac8676b34e3e96c58c32d3dbffc475388974d1f\\index.js",
+          "line": 3061,
+          "ruleId": "system-reloadUI",
+          "note": "移除 `/api/system/reloadUI`。请使用 `/api/ui/reloadUI`",
+          "match": "\"/api/system/reloadUI"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\HaoCeans__siyuan-toolbar-customizer_1ac8676b34e3e96c58c32d3dbffc475388974d1f\\index.js",
+          "line": 3081,
+          "ruleId": "system-reloadUI",
+          "note": "移除 `/api/system/reloadUI`。请使用 `/api/ui/reloadUI`",
+          "match": "\"/api/system/reloadUI"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "hausen1012__siyuan-plugin-pic-bed-manager_021471fc75a085710b69bb1bf9a9f897f222b873",
+      "repoUrl": "hausen1012/siyuan-plugin-pic-bed-manager@021471fc75a085710b69bb1bf9a9f897f222b873",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\hausen1012__siyuan-plugin-pic-bed-manager_021471fc75a085710b69bb1bf9a9f897f222b873\\index.js",
+          "line": 22,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "HowcanoeWang__siyuan-plugin-background-cover_3e383bb28c21b6427a70c61fedb220763427c4ef",
+      "repoUrl": "HowcanoeWang/siyuan-plugin-background-cover@3e383bb28c21b6427a70c61fedb220763427c4ef",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\HowcanoeWang__siyuan-plugin-background-cover_3e383bb28c21b6427a70c61fedb220763427c4ef\\index.js",
+          "line": 28,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "hqweay__siyuan-hqweay-go_190adb71d9e9366d63543a9d3c9db0c33bb2a47a",
+      "repoUrl": "hqweay/siyuan-hqweay-go@190adb71d9e9366d63543a9d3c9db0c33bb2a47a",
+      "matchCount": 3,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 1,
+        "storage-setLocalStorage": 1,
+        "rowID-keyword": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\hqweay__siyuan-hqweay-go_190adb71d9e9366d63543a9d3c9db0c33bb2a47a\\index.js",
+          "line": 593,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\hqweay__siyuan-hqweay-go_190adb71d9e9366d63543a9d3c9db0c33bb2a47a\\index.js",
+          "line": 9,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\hqweay__siyuan-hqweay-go_190adb71d9e9366d63543a9d3c9db0c33bb2a47a\\index.js",
+          "line": 593,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "IAliceBobI__sy-progressive-plugin_ff3c33143ede828471f3c99afd7eab9bd7175c9a",
+      "repoUrl": "IAliceBobI/sy-progressive-plugin@ff3c33143ede828471f3c99afd7eab9bd7175c9a",
+      "matchCount": 1,
+      "byRule": {
+        "rowID-keyword": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\IAliceBobI__sy-progressive-plugin_ff3c33143ede828471f3c99afd7eab9bd7175c9a\\index.js",
+          "line": 257,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c",
+      "repoUrl": "InEase/siyuan-attributes-panel@48ece4f7268620e49bb2254794e662c099d4d74c",
+      "matchCount": 12,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 5,
+        "rowID-keyword": 7
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 37,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\InEase__siyuan-attributes-panel_48ece4f7268620e49bb2254794e662c099d4d74c\\index.js",
+          "line": 942,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Lizhen0628__siyuan-ai_3a18996dab692257f984996683b0b978b38c2685",
+      "repoUrl": "Lizhen0628/siyuan-ai@3a18996dab692257f984996683b0b978b38c2685",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Lizhen0628__siyuan-ai_3a18996dab692257f984996683b0b978b38c2685\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b",
+      "repoUrl": "lk251066/siyuan-copilot-codex@0cd011626c54069fafcaae63b82315bf631c634b",
+      "matchCount": 9,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 3,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 3,
+        "rowID-keyword": 3
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b\\index.js",
+          "line": 1,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b\\index.js",
+          "line": 1,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b\\index.js",
+          "line": 633,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b\\index.js",
+          "line": 648,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b\\index.js",
+          "line": 653,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp\\index.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b\\mcp\\index.cjs",
+          "line": 1487,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "mcp\\index.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b\\mcp\\index.cjs",
+          "line": 1494,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "mcp\\siyuan-mcp\\index.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b\\mcp\\siyuan-mcp\\index.cjs",
+          "line": 1487,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "mcp\\siyuan-mcp\\index.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\lk251066__siyuan-copilot-codex_0cd011626c54069fafcaae63b82315bf631c634b\\mcp\\siyuan-mcp\\index.cjs",
+          "line": 1494,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "loonghfut__siyuan-database-display_3432878abe41b4511cd1b1031e426573056db64e",
+      "repoUrl": "loonghfut/siyuan-database-display@3432878abe41b4511cd1b1031e426573056db64e",
+      "matchCount": 8,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 1,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 1,
+        "searchAttributeViewNonRelationKey": 1,
+        "rowID-keyword": 5
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\loonghfut__siyuan-database-display_3432878abe41b4511cd1b1031e426573056db64e\\index.js",
+          "line": 34,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\loonghfut__siyuan-database-display_3432878abe41b4511cd1b1031e426573056db64e\\index.js",
+          "line": 34,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\loonghfut__siyuan-database-display_3432878abe41b4511cd1b1031e426573056db64e\\index.js",
+          "line": 34,
+          "ruleId": "searchAttributeViewNonRelationKey",
+          "note": "移除 `/api/av/searchAttributeViewNonRelationKey`。请使用 `/api/av/getAttributeViewKeysByAvID` 并在客户端实现过滤逻辑",
+          "match": "searchAttributeViewNonRelationKey"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\loonghfut__siyuan-database-display_3432878abe41b4511cd1b1031e426573056db64e\\index.js",
+          "line": 34,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\loonghfut__siyuan-database-display_3432878abe41b4511cd1b1031e426573056db64e\\index.js",
+          "line": 34,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\loonghfut__siyuan-database-display_3432878abe41b4511cd1b1031e426573056db64e\\index.js",
+          "line": 34,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\loonghfut__siyuan-database-display_3432878abe41b4511cd1b1031e426573056db64e\\index.js",
+          "line": 34,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\loonghfut__siyuan-database-display_3432878abe41b4511cd1b1031e426573056db64e\\index.js",
+          "line": 34,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "LunaNorth__siyuan-deco_f6bb5e5ace132fdb77d3c063bc5f9051042bca40",
+      "repoUrl": "LunaNorth/siyuan-deco@f6bb5e5ace132fdb77d3c063bc5f9051042bca40",
+      "matchCount": 1,
+      "byRule": {
+        "attr-resetBlockAttrs": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\LunaNorth__siyuan-deco_f6bb5e5ace132fdb77d3c063bc5f9051042bca40\\index.js",
+          "line": 4377,
+          "ruleId": "attr-resetBlockAttrs",
+          "note": "移除 `/api/attr/resetBlockAttrs`。请配合使用 `/api/attr/setBlockAttrs` 与 `/api/attr/getBlockAttrs`。",
+          "match": "resetBlockAttrs"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Macavity__siyuan-database-properties-panel_e88ca1b843eac572bd2ed7ac8737661adeafde5e",
+      "repoUrl": "Macavity/siyuan-database-properties-panel@e88ca1b843eac572bd2ed7ac8737661adeafde5e",
+      "matchCount": 8,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 1,
+        "rowID-keyword": 7
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Macavity__siyuan-database-properties-panel_e88ca1b843eac572bd2ed7ac8737661adeafde5e\\index.js",
+          "line": 17,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Macavity__siyuan-database-properties-panel_e88ca1b843eac572bd2ed7ac8737661adeafde5e\\index.js",
+          "line": 17,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Macavity__siyuan-database-properties-panel_e88ca1b843eac572bd2ed7ac8737661adeafde5e\\index.js",
+          "line": 22,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Macavity__siyuan-database-properties-panel_e88ca1b843eac572bd2ed7ac8737661adeafde5e\\index.js",
+          "line": 29,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Macavity__siyuan-database-properties-panel_e88ca1b843eac572bd2ed7ac8737661adeafde5e\\index.js",
+          "line": 29,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Macavity__siyuan-database-properties-panel_e88ca1b843eac572bd2ed7ac8737661adeafde5e\\index.js",
+          "line": 29,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Macavity__siyuan-database-properties-panel_e88ca1b843eac572bd2ed7ac8737661adeafde5e\\index.js",
+          "line": 29,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Macavity__siyuan-database-properties-panel_e88ca1b843eac572bd2ed7ac8737661adeafde5e\\index.js",
+          "line": 29,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "notesynchelper__siyuan-notehelper_76f7a18ad1ae59b77cccf13d52d3781e9499a022",
+      "repoUrl": "notesynchelper/siyuan-notehelper@76f7a18ad1ae59b77cccf13d52d3781e9499a022",
+      "matchCount": 4,
+      "byRule": {
+        "refreshFiletree": 4
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\notesynchelper__siyuan-notehelper_76f7a18ad1ae59b77cccf13d52d3781e9499a022\\index.js",
+          "line": 137,
+          "ruleId": "refreshFiletree",
+          "note": "移除 `/api/filetree/refreshFiletree`。请使用 `/api/system/rebuildDataIndex`",
+          "match": "refreshFiletree"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\notesynchelper__siyuan-notehelper_76f7a18ad1ae59b77cccf13d52d3781e9499a022\\index.js",
+          "line": 137,
+          "ruleId": "refreshFiletree",
+          "note": "移除 `/api/filetree/refreshFiletree`。请使用 `/api/system/rebuildDataIndex`",
+          "match": "refreshFiletree"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\notesynchelper__siyuan-notehelper_76f7a18ad1ae59b77cccf13d52d3781e9499a022\\index.js",
+          "line": 137,
+          "ruleId": "refreshFiletree",
+          "note": "移除 `/api/filetree/refreshFiletree`。请使用 `/api/system/rebuildDataIndex`",
+          "match": "refreshFiletree"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\notesynchelper__siyuan-notehelper_76f7a18ad1ae59b77cccf13d52d3781e9499a022\\index.js",
+          "line": 137,
+          "ruleId": "refreshFiletree",
+          "note": "移除 `/api/filetree/refreshFiletree`。请使用 `/api/system/rebuildDataIndex`",
+          "match": "refreshFiletree"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "onemorework__SiyuanWechatSync_a8ec6ee23d2344286fdb03912d44ca91e399fa33",
+      "repoUrl": "onemorework/SiyuanWechatSync@a8ec6ee23d2344286fdb03912d44ca91e399fa33",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\onemorework__SiyuanWechatSync_a8ec6ee23d2344286fdb03912d44ca91e399fa33\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "peng1999__siyuan-web-archive-plugin_0ec6be706c26a076591443fccb830814a9fa8d90",
+      "repoUrl": "peng1999/siyuan-web-archive-plugin@0ec6be706c26a076591443fccb830814a9fa8d90",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\peng1999__siyuan-web-archive-plugin_0ec6be706c26a076591443fccb830814a9fa8d90\\index.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "shijianjs__siyuan-plugin-iconify-emoji_e18638060331fdbed6f3f89ccc40da1af3ad5838",
+      "repoUrl": "shijianjs/siyuan-plugin-iconify-emoji@e18638060331fdbed6f3f89ccc40da1af3ad5838",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\shijianjs__siyuan-plugin-iconify-emoji_e18638060331fdbed6f3f89ccc40da1af3ad5838\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "shijianjs__siyuan-plugin-markmap-view_70577789fceefb312f4870811dd2297ea95fb087",
+      "repoUrl": "shijianjs/siyuan-plugin-markmap-view@70577789fceefb312f4870811dd2297ea95fb087",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\shijianjs__siyuan-plugin-markmap-view_70577789fceefb312f4870811dd2297ea95fb087\\index.js",
+          "line": 427,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "syh19__siyuan-plugin-task-list_746f391824503adaf6adda1953531e2fb69c1d80",
+      "repoUrl": "syh19/siyuan-plugin-task-list@746f391824503adaf6adda1953531e2fb69c1d80",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\syh19__siyuan-plugin-task-list_746f391824503adaf6adda1953531e2fb69c1d80\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422",
+      "repoUrl": "Szerelem0617/siyuan-plugins-index@b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422",
+      "matchCount": 11,
+      "byRule": {
+        "av-batchSetAttributeViewBlockAttrs-rowID": 5,
+        "storage-setLocalStorage": 1,
+        "rowID-keyword": 5
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 23,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 41,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 41,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 41,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 76,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 13,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 23,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 23,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 23,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 23,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Szerelem0617__siyuan-plugins-index_b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422\\index.js",
+          "line": 41,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "TCOTC__install-package_3d8388ba7af59fc6ecfa4ea182c78a141b866ba9",
+      "repoUrl": "TCOTC/install-package@3d8388ba7af59fc6ecfa4ea182c78a141b866ba9",
+      "matchCount": 2,
+      "byRule": {
+        "system-reloadUI": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\TCOTC__install-package_3d8388ba7af59fc6ecfa4ea182c78a141b866ba9\\index.js",
+          "line": 36,
+          "ruleId": "system-reloadUI",
+          "note": "移除 `/api/system/reloadUI`。请使用 `/api/ui/reloadUI`",
+          "match": "/api/system/reloadUI"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\TCOTC__install-package_3d8388ba7af59fc6ecfa4ea182c78a141b866ba9\\index.js",
+          "line": 36,
+          "ruleId": "system-reloadUI",
+          "note": "移除 `/api/system/reloadUI`。请使用 `/api/ui/reloadUI`",
+          "match": "\"/api/system/reloadUI"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "WingDr__siyuan-plugin-citation_fda43b4460b63bb0f917dff657033575f397a7f8",
+      "repoUrl": "WingDr/siyuan-plugin-citation@fda43b4460b63bb0f917dff657033575f397a7f8",
+      "matchCount": 5,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 2,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 3
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\WingDr__siyuan-plugin-citation_fda43b4460b63bb0f917dff657033575f397a7f8\\index.js",
+          "line": 205,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\WingDr__siyuan-plugin-citation_fda43b4460b63bb0f917dff657033575f397a7f8\\index.js",
+          "line": 205,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\WingDr__siyuan-plugin-citation_fda43b4460b63bb0f917dff657033575f397a7f8\\index.js",
+          "line": 205,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\WingDr__siyuan-plugin-citation_fda43b4460b63bb0f917dff657033575f397a7f8\\index.js",
+          "line": 205,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\WingDr__siyuan-plugin-citation_fda43b4460b63bb0f917dff657033575f397a7f8\\index.js",
+          "line": 259,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "移除 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "xstarling__sy-git-sync-plugin_51440034f386779aeaf8a7a047526edae47e3968",
+      "repoUrl": "xstarling/sy-git-sync-plugin@51440034f386779aeaf8a7a047526edae47e3968",
+      "matchCount": 1,
+      "byRule": {
+        "refreshFiletree": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\xstarling__sy-git-sync-plugin_51440034f386779aeaf8a7a047526edae47e3968\\index.js",
+          "line": 3,
+          "ruleId": "refreshFiletree",
+          "note": "移除 `/api/filetree/refreshFiletree`。请使用 `/api/system/rebuildDataIndex`",
+          "match": "refreshFiletree"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "xueweizhong__siyuan-plugin-kanban-archiver_52a9db72baef252830fe5fbfd18864dacfa6497d",
+      "repoUrl": "xueweizhong/siyuan-plugin-kanban-archiver@52a9db72baef252830fe5fbfd18864dacfa6497d",
+      "matchCount": 1,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\xueweizhong__siyuan-plugin-kanban-archiver_52a9db72baef252830fe5fbfd18864dacfa6497d\\index.js",
+          "line": 1,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "移除 `/api/av/setAttributeViewBlockAttr` 的 `rowID` 参数。请使用 `itemID` 参数",
+          "match": "setAttributeViewBlockAttr"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "yangmingyuan380__siyuan-plugin-task-management_096c43673f102f4ad386794324b973115e7d10ef",
+      "repoUrl": "yangmingyuan380/siyuan-plugin-task-management@096c43673f102f4ad386794324b973115e7d10ef",
+      "matchCount": 4,
+      "byRule": {
+        "rowID-keyword": 4
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangmingyuan380__siyuan-plugin-task-management_096c43673f102f4ad386794324b973115e7d10ef\\index.js",
+          "line": 108,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangmingyuan380__siyuan-plugin-task-management_096c43673f102f4ad386794324b973115e7d10ef\\index.js",
+          "line": 108,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangmingyuan380__siyuan-plugin-task-management_096c43673f102f4ad386794324b973115e7d10ef\\index.js",
+          "line": 108,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangmingyuan380__siyuan-plugin-task-management_096c43673f102f4ad386794324b973115e7d10ef\\index.js",
+          "line": 108,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c",
+      "repoUrl": "yangtaihong59/siyuan-plugins-mcp-sisyphus@cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c",
+      "matchCount": 130,
+      "byRule": {
+        "rowID-keyword": 130
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 72,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 72,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 72,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 72,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 72,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 72,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 78,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\index.js",
+          "line": 79,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 192,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 200,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "mcp-server.cjs",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus_cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c\\mcp-server.cjs",
+          "line": 201,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "zuoez02__siyuan-plugin-slide_350b669a13bd9b5f10140d6e9b47c53db6684390",
+      "repoUrl": "zuoez02/siyuan-plugin-slide@350b669a13bd9b5f10140d6e9b47c53db6684390",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\zuoez02__siyuan-plugin-slide_350b669a13bd9b5f10140d6e9b47c53db6684390\\index.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "zuoez02__siyuan-plugin-webview-flomo_4e76e1c21c5780448b098997c63096f63c391895",
+      "repoUrl": "zuoez02/siyuan-plugin-webview-flomo@4e76e1c21c5780448b098997c63096f63c391895",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\zuoez02__siyuan-plugin-webview-flomo_4e76e1c21c5780448b098997c63096f63c391895\\index.js",
+          "line": 119,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-custom-block_0b44cad3eee9ba9b171ec79aa7a791cb891d6e27",
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-custom-block@0b44cad3eee9ba9b171ec79aa7a791cb891d6e27",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-custom-block_0b44cad3eee9ba9b171ec79aa7a791cb891d6e27\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-custom-fonts_698960959902f0a40fc3334f8f42f33ae6b082a5",
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-custom-fonts@698960959902f0a40fc3334f8f42f33ae6b082a5",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-custom-fonts_698960959902f0a40fc3334f8f42f33ae6b082a5\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-inbox_b29aef3b4eb9557b1047300ef5a0b4c1b8c6cd42",
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-inbox@b29aef3b4eb9557b1047300ef5a0b4c1b8c6cd42",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "assets\\inbox-aHbzAbC0.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-inbox_b29aef3b4eb9557b1047300ef5a0b4c1b8c6cd42\\assets\\inbox-aHbzAbC0.js",
+          "line": 39,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-inbox_b29aef3b4eb9557b1047300ef5a0b4c1b8c6cd42\\index.js",
+          "line": 15,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-jupyter-client_4a93ba6a384162b79e520871f776702346b7d8d8",
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-jupyter-client@4a93ba6a384162b79e520871f776702346b7d8d8",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-jupyter-client_4a93ba6a384162b79e520871f776702346b7d8d8\\index.js",
+          "line": 281,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "workers\\jupyter.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-jupyter-client_4a93ba6a384162b79e520871f776702346b7d8d8\\workers\\jupyter.js",
+          "line": 2973,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-keepass_361f318cd2cb89f25fee2f42e318aadc8d9c0bdb",
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-keepass@361f318cd2cb89f25fee2f42e318aadc8d9c0bdb",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-keepass_361f318cd2cb89f25fee2f42e318aadc8d9c0bdb\\index.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "keeweb\\plugins\\siyuan\\plugin.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-keepass_361f318cd2cb89f25fee2f42e318aadc8d9c0bdb\\keeweb\\plugins\\siyuan\\plugin.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-monaco-editor_f1f3beabe29993fdb061f097788483bf009afdf5",
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-monaco-editor@f1f3beabe29993fdb061f097788483bf009afdf5",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "assets\\vditor-CIzTyJV1.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-monaco-editor_f1f3beabe29993fdb061f097788483bf009afdf5\\assets\\vditor-CIzTyJV1.js",
+          "line": 279,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-typewriter_cbc6ec85d42567ad5db1df67007f669ba478a339",
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-typewriter@cbc6ec85d42567ad5db1df67007f669ba478a339",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-typewriter_cbc6ec85d42567ad5db1df67007f669ba478a339\\index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-wakatime_20572b49bd184572571f4c58364b037a34638dd1",
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-wakatime@20572b49bd184572571f4c58364b037a34638dd1",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-wakatime_20572b49bd184572571f4c58364b037a34638dd1\\index.js",
+          "line": 142,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "workers\\wakatime.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-wakatime_20572b49bd184572571f4c58364b037a34638dd1\\workers\\wakatime.js",
+          "line": 3021,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-webview_ab5943973dfcea9d30f7abfab98ea33f2e28befd",
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-webview@ab5943973dfcea9d30f7abfab98ea33f2e28befd",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-webview_ab5943973dfcea9d30f7abfab98ea33f2e28befd\\index.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 `/api/storage/setLocalStorage`。请使用 `/api/storage/setLocalStorageVal` 设置单个键值对。`app` 参数可在插件中通过 `Constants.SIYUAN_APPID` 或 `this.app.appId` 获取。如需设置多个键，请多次调用该接口。",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "typ": "widgets",
+      "slug": "BryceAndJuly__Whiteboard_a649873020f7e0db26f168ca858fa00e8d883acc",
+      "repoUrl": "BryceAndJuly/Whiteboard@a649873020f7e0db26f168ca858fa00e8d883acc",
+      "matchCount": 3,
+      "byRule": {
+        "rowID-keyword": 3
+      },
+      "matches": [
+        {
+          "file": "theme\\config.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\widgets\\BryceAndJuly__Whiteboard_a649873020f7e0db26f168ca858fa00e8d883acc\\theme\\config.js",
+          "line": 521,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "theme\\config.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\widgets\\BryceAndJuly__Whiteboard_a649873020f7e0db26f168ca858fa00e8d883acc\\theme\\config.js",
+          "line": 523,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        },
+        {
+          "file": "theme\\config.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\widgets\\BryceAndJuly__Whiteboard_a649873020f7e0db26f168ca858fa00e8d883acc\\theme\\config.js",
+          "line": 526,
+          "ruleId": "rowID-keyword",
+          "note": "源码中出现 `rowID` 时对照 #15727：移除 `/api/av/setAttributeViewBlockAttr` 与 `/api/av/batchSetAttributeViewBlockAttrs` 的 `rowID` 参数，请使用 `itemID` 参数。",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "typ": "widgets",
+      "slug": "hito0512__DynamicTodo_80269ce5923cbe5319365cd56df93530db635573",
+      "repoUrl": "hito0512/DynamicTodo@80269ce5923cbe5319365cd56df93530db635573",
+      "matchCount": 2,
+      "byRule": {
+        "refreshFiletree": 2
+      },
+      "matches": [
+        {
+          "file": "script\\api.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\widgets\\hito0512__DynamicTodo_80269ce5923cbe5319365cd56df93530db635573\\script\\api.js",
+          "line": 1,
+          "ruleId": "refreshFiletree",
+          "note": "移除 `/api/filetree/refreshFiletree`。请使用 `/api/system/rebuildDataIndex`",
+          "match": "refreshFiletree"
+        },
+        {
+          "file": "script\\api.js",
+          "absFile": "D:\\CodeProjects\\apis-breaking-changes\\extracted\\widgets\\hito0512__DynamicTodo_80269ce5923cbe5319365cd56df93530db635573\\script\\api.js",
+          "line": 1,
+          "ruleId": "refreshFiletree",
+          "note": "移除 `/api/filetree/refreshFiletree`。请使用 `/api/system/rebuildDataIndex`",
+          "match": "refreshFiletree"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "issue": "https://github.com/siyuan-note/siyuan/issues/15727",
+  "packages": [
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-wakatime@20572b49bd184572571f4c58364b037a34638dd1",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 142,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        },
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "workers/wakatime.js",
+          "line": 3021,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": "setLocalStorage: { pathname: \"/api/storage/setLocalStorage\", method: \"POST\" },"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-webview@ab5943973dfcea9d30f7abfab98ea33f2e28befd",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 5,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": ",getRecentDocs:{pathname:\"/api/storage/getRecentDocs\",method:\"POST\"},setLocalStorage:{pathname:\"/api/storage/setLocalStorage\",method:\"POST\"},setLocalStorageVal:{pathname:\"/api/storage/setLocalStorageVal\",method:\"POST\"}},"
+        }
+      ]
+    },
+    {
+      "repoUrl": "BryceAndJuly/Whiteboard@a649873020f7e0db26f168ca858fa00e8d883acc",
+      "typ": "widgets",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "theme/config.js",
+          "line": 521,
+          "reason": "主题配置中的 rowID 字符串，与 AV HTTP API 无关",
+          "snippet": "const rowID = cellValue.relation.blockIDs[index];"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "theme/config.js",
+          "line": 523,
+          "reason": "主题配置中的 rowID 字符串，与 AV HTTP API 无关",
+          "snippet": "text += `<span data-row-id=\"${rowID}\" class=\"av__cell--relation\"><span class=\"b3-menu__avemoji${showIcon ? \"\" : \" fn__none\"}\">➖</span><span class=\"av__celltext\">${window.top.Lute.EscapeHTMLStr(item.block.content || windo"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "theme/config.js",
+          "line": 526,
+          "reason": "主题配置中的 rowID 字符串，与 AV HTTP API 无关",
+          "snippet": "text += `<span data-row-id=\"${rowID}\" class=\"av__cell--relation\" data-block-id=\"${item.block.id}\"><span class=\"b3-menu__avemoji${showIcon ? \"\" : \" fn__none\"}\" data-unicode=\"${item.block.icon || \"\"}\">${unicode2Emoji(item."
+        }
+      ]
+    },
+    {
+      "repoUrl": "hito0512/DynamicTodo@80269ce5923cbe5319365cd56df93530db635573",
+      "typ": "widgets",
+      "findings": [
+        {
+          "ruleId": "refreshFiletree",
+          "confirmed": true,
+          "file": "script/api.js",
+          "line": 1,
+          "reason": "代码引用 refreshFiletree，与文件树刷新 API 相关",
+          "snippet": "s httpRequest,httpGet,httpPost,获取文件内容 as getFileContent,写入文件 as putFile,克隆文档 as duplicateDoc,刷新文档树 as refreshFiletree,以id获取完整人类可读路径 as getFullHPathByID,获取块信息 as getBlockInfo,getRefIDs,getBlockDOM,getDocInfo,createBacklin"
+        }
+      ]
+    }
+  ]
+}

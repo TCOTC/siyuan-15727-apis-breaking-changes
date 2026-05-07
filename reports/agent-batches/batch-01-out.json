@@ -1,0 +1,627 @@
+{
+  "issue": "https://github.com/siyuan-note/siyuan/issues/15727",
+  "packages": [
+    {
+      "repoUrl": "Achuan-2/siyuan-plugin-copilot@fda73dab399e8b60b476528f59779b488c5ccd92",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/api.ts",
+          "line": 749,
+          "reason": "注释说明历史 rowID，非请求字段",
+          "snippet": "* @param itemID 行ID (v3.3.1+使用itemID，之前版本使用rowID)"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api.ts",
+          "line": 752,
+          "reason": "请求体已使用 itemID，未向 set 接口传 rowID",
+          "snippet": "export async function setAttributeViewBlockAttr(avID: string, keyID: string, itemID: string, value: any): Promise<any> {"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api.ts",
+          "line": 759,
+          "reason": "请求体已使用 itemID，未向 set 接口传 rowID",
+          "snippet": "let url = '/api/av/setAttributeViewBlockAttr';"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": true,
+          "file": "src/api.ts",
+          "line": 768,
+          "reason": "TypeScript 类型仍使用 values[].rowID，与批量接口字段变更相关",
+          "snippet": "export async function batchSetAttributeViewBlockAttrs(avID: string, values: Array<{ keyID: string, rowID: string, value: any }>): Promise<any> {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/api.ts",
+          "line": 768,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "export async function batchSetAttributeViewBlockAttrs(avID: string, values: Array<{ keyID: string, rowID: string, value: any }>): Promise<any> {"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": true,
+          "file": "src/api.ts",
+          "line": 773,
+          "reason": "TypeScript 类型仍使用 values[].rowID，与批量接口字段变更相关",
+          "snippet": "let url = '/api/av/batchSetAttributeViewBlockAttrs';"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 31,
+          "reason": "仅为从 api 的 import，非请求构造",
+          "snippet": "setAttributeViewBlockAttr,"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 32,
+          "reason": "import 清单",
+          "snippet": "batchSetAttributeViewBlockAttrs,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/index.ts",
+          "line": 1504,
+          "reason": "工具 schema/示例仍指导传入 rowID 至批量接口",
+          "snippet": "- rowID: 行ID"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/index.ts",
+          "line": 1512,
+          "reason": "工具 schema/示例仍指导传入 rowID 至批量接口",
+          "snippet": "{ \"keyID\": \"20250716235026-njmx362\", \"rowID\": \"20250716235124-6qqlnpw\", \"value\": { \"block\": { \"content\": \"Test\" } } },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/index.ts",
+          "line": 1513,
+          "reason": "工具 schema/示例仍指导传入 rowID 至批量接口",
+          "snippet": "{ \"keyID\": \"20250716235026-a0v1j35\", \"rowID\": \"20250716235124-6qqlnpw\", \"value\": { \"number\": { \"content\": 111 } } },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/index.ts",
+          "line": 1514,
+          "reason": "工具 schema/示例仍指导传入 rowID 至批量接口",
+          "snippet": "{ \"keyID\": \"20250716235026-a0v1j35\", \"rowID\": \"20250716235124-6qqlnpw\", \"value\": { \"mSelect\": [{ \"content\": \"选项1\", \"color\": \"2\" }] } }"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/index.ts",
+          "line": 1535,
+          "reason": "工具 schema/示例仍指导传入 rowID 至批量接口",
+          "snippet": "description: '属性值数组，每个元素包含 keyID、rowID 和 value',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/tools/index.ts",
+          "line": 1538,
+          "reason": "工具 schema/示例仍指导传入 rowID 至批量接口",
+          "snippet": "description: '单元格值对象，如 { \"keyID\": \"列ID\", \"rowID\": \"行ID\", \"value\": { \"text\": { \"content\": \"文本\" } } }',"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 2724,
+          "reason": "Markdown 文档说明，非运行时请求",
+          "snippet": "#### POST /api/av/setAttributeViewBlockAttr - 设置块属性值"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 2731,
+          "reason": "文档说明",
+          "snippet": "#### POST /api/av/batchSetAttributeViewBlockAttrs - 批量设置属性值"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 2734,
+          "reason": "Markdown API 列表说明",
+          "snippet": "- values: Array<{keyID: string, rowID: string, value: any}> - 属性值数组"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/tools/index.ts",
+          "line": 3649,
+          "reason": "运行时调用已用 itemID 参数，未构造 rowID",
+          "snippet": "const result = await setAttributeViewBlockAttr(avID, keyID, itemID, normalizedValue);"
+        },
+        {
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "confirmed": true,
+          "file": "src/tools/index.ts",
+          "line": 3675,
+          "reason": "批量工具透传 values，类型/文档仍用 rowID",
+          "snippet": "const result = await batchSetAttributeViewBlockAttrs(avID, normalizedValues);"
+        }
+      ]
+    },
+    {
+      "repoUrl": "AirParty/siyuan-plugin-niop-DataBaseTable@0cecc24224ff16930bc8bcc91cdac9d79ec90f46",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 45,
+          "reason": "请求体仍包含 rowID 字段调用 setAttributeViewBlockAttr",
+          "snippet": "o,l=null)=>{let a=null;o.checkerResult.result&&(a=o.checkerResult.value,(0,k.fetchPost)(\"/api/av/setAttributeViewBlockAttr\",{avID:e,keyID:t,rowID:n,cellID:s,value:a},r=>{l&&l(r)}))},le=(e,t,n,s,o,l=null)=>{(0,k.fetchPost"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 45,
+          "reason": "fetchPost 调用 setAttributeViewBlockAttr 且载荷含 rowID",
+          "snippet": "esult.result&&(a=o.checkerResult.value,(0,k.fetchPost)(\"/api/av/setAttributeViewBlockAttr\",{avID:e,keyID:t,rowID:n,cellID:s,value:a},r=>{l&&l(r)}))},le=(e,t,n,s,o,l=null)=>{(0,k.fetchPost)(\"/api/av/setAttributeViewBlockA"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 46,
+          "reason": "minified 入口行含 rowID 与 AV 调用",
+          "snippet": "ce(/\\n/g,\"<br>\"),X=(e,t)=>{const n=Ne(t);n!=null?le(e.resourceAVID,t.getAttribute(\"keyID\"),t.getAttribute(\"rowID\"),t.getAttribute(\"cellID\"),n):console.log(`error with ${t.getAttribute(\"niotInput\")}`),Me(e,t)},Me=(e,t)=>{"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "index.js",
+          "line": 307,
+          "reason": "渲染模板含 rowID 属性，供编辑回调写入 AV",
+          "snippet": "e=n.value.block.content,e=L(e),e=`<span contenteditable=\"${i}\"  niopInput=\"block\" keyID=\"${n.value.keyID}\" rowID=\"${s.id}\" cellID=\"${n.value.id}\">${e}</span>`;break;case\"text\":e=n.value.text.content,e=L(e),e=`<span conte"
+        }
+      ]
+    },
+    {
+      "repoUrl": "famotime/siyuan-sou-easy@19726141d326c9bf26e8f61f3fd19a53553b4ea4",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view-search.ts",
+          "line": 113,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "const syntheticBlockId = `${candidate.avBlockId}::${candidate.targetKind}::${candidate.itemID ?? candidate.rowID ?? candidate.keyID}:${index}`"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view-search.ts",
+          "line": 148,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: candidate.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view-search.ts",
+          "line": 154,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "id: `av:${candidate.avBlockId}:${candidate.targetKind}:${candidate.itemID ?? candidate.rowID ?? ''}:${candidate.keyID}:${match.start}:${match.end}`,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-candidate-policy.ts",
+          "line": 66,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "const rowIdentity = candidate.itemID ?? candidate.rowID ?? ''"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-candidates.ts",
+          "line": 100,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "const rowID = resolveRowId(row)"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-candidates.ts",
+          "line": 120,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-candidates.ts",
+          "line": 269,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "return row.rowID ?? row.itemID ?? row.id"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 161,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "itemID: group.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 163,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: group.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 195,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID?: string"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 355,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: string | undefined,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 362,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/attribute-view/search-types.ts",
+          "line": 19,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID?: string"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/editor/attribute-view.ts",
+          "line": 104,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "const rowIdentifiers = [attributeView.rowID, attributeView.itemID]"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/editor/attribute-view.ts",
+          "line": 261,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "const rowIdentifiers = [attributeView.itemID, attributeView.rowID]"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/features/search-replace/types.ts",
+          "line": 92,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID?: string"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-candidate-policy.test.ts",
+          "line": 44,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-candidate-policy.test.ts",
+          "line": 74,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-candidate-policy.test.ts",
+          "line": 84,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 141,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-3',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 290,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: match.attributeView?.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 292,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "{ columnIndex: 0, keyID: 'col-fixed', rowID: 'item-1' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 293,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "{ columnIndex: 1, keyID: 'col-main', rowID: 'item-1' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 294,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "{ columnIndex: 2, keyID: 'col-tail', rowID: 'item-1' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 295,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "{ columnIndex: 0, keyID: 'col-fixed', rowID: 'item-2' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 296,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "{ columnIndex: 1, keyID: 'col-main', rowID: 'item-2' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 297,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "{ columnIndex: 2, keyID: 'col-tail', rowID: 'item-2' },"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 508,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 626,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: match.attributeView?.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 632,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 638,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 187,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 307,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-card-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 369,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 439,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 495,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'item-kanban-1',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/store-context.test.ts",
+          "line": 1642,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: match.attributeView?.rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/store-context.test.ts",
+          "line": 1647,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'row-b',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/store-context.test.ts",
+          "line": 1652,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'row-b',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/store-context.test.ts",
+          "line": 1657,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'row-a',"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "tests/store-context.test.ts",
+          "line": 1662,
+          "reason": "搜索/替换领域模型的行标识，未构造 set/batch 的 rowID 参数",
+          "snippet": "rowID: 'row-a',"
+        }
+      ]
+    },
+    {
+      "repoUrl": "FEUAZUR/notion-importer@a2490af9c164bc362ff3cc9c97bb95cbbc03c373",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/libs/formats/notion/convert-to-md.ts",
+          "line": 3689,
+          "reason": "TypeScript 类型谓词变量名，非 API 载荷",
+          "snippet": ".filter((rowID): rowID is string => Boolean(rowID));"
+        }
+      ]
+    },
+    {
+      "repoUrl": "frostime/sy-f-misc@0b61be5dcb8114d22f864606ed7f5b79e959998d",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 133,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "* @param rowID Row ID"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 137,
+          "reason": "已同时发送 itemID，含 #15727 兼容注释",
+          "snippet": "export const setAttributeViewBlockAttr = async ("
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 140,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "rowID: string,"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 145,
+          "reason": "已同时发送 itemID，含 #15727 兼容注释",
+          "snippet": "const result = await request('/api/av/setAttributeViewBlockAttr', {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 148,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "rowID: rowID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "src/api/av.ts",
+          "line": 149,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "itemID: rowID,  //https://github.com/siyuan-note/siyuan/issues/15727"
+        },
+        {
+          "ruleId": "searchAttributeViewNonRelationKey",
+          "confirmed": true,
+          "file": "src/api/av.ts",
+          "line": 524,
+          "reason": "调用已移除的 searchAttributeViewNonRelationKey",
+          "snippet": "export const searchAttributeViewNonRelationKey = async ("
+        },
+        {
+          "ruleId": "searchAttributeViewNonRelationKey",
+          "confirmed": true,
+          "file": "src/api/av.ts",
+          "line": 530,
+          "reason": "调用已移除的 searchAttributeViewNonRelationKey",
+          "snippet": "const result = await request('/api/av/searchAttributeViewNonRelationKey', {"
+        },
+        {
+          "ruleId": "refreshFiletree",
+          "confirmed": true,
+          "file": "src/func/post-doc/core.ts",
+          "line": 213,
+          "reason": "调用已移除的 refreshFiletree 接口",
+          "snippet": "await request(host, port, token, '/api/filetree/refreshFiletree', {});"
+        }
+      ]
+    }
+  ]
+}

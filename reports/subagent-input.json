@@ -1,0 +1,3498 @@
+{
+  "tasks": [
+    {
+      "repoUrl": "Achuan-2/siyuan-plugin-copilot@fda73dab399e8b60b476528f59779b488c5ccd92",
+      "typ": "plugins",
+      "slug": "Achuan-2__siyuan-plugin-copilot__fda73da",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Achuan-2__siyuan-plugin-copilot__fda73da\\siyuan-plugin-copilot-fda73dab399e8b60b476528f59779b488c5ccd92",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Achuan-2__siyuan-plugin-copilot__fda73da",
+      "matchCount": 19,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 5,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 5,
+        "rowID-keyword": 9
+      },
+      "matches": [
+        {
+          "file": "src/api.ts",
+          "line": 752,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 759,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 768,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 773,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 749,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 768,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 31,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 2724,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 3649,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 32,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 2731,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 3675,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 1504,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 1512,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 1513,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 1514,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 1535,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 1538,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 2734,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "AirParty/siyuan-plugin-niop-DataBaseTable@0cecc24224ff16930bc8bcc91cdac9d79ec90f46",
+      "typ": "plugins",
+      "slug": "AirParty__siyuan-plugin-niop-DataBaseTable__0cecc24",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable__0cecc24\\siyuan-plugin-niop-DataBaseTable-0cecc24224ff16930bc8bcc91cdac9d79ec90f46",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\AirParty__siyuan-plugin-niop-DataBaseTable__0cecc24",
+      "matchCount": 18,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 2,
+        "rowID-keyword": 16
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 45,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "line": 45,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "index.js",
+          "line": 45,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 45,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 46,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 46,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "index.js",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "famotime/siyuan-sou-easy@19726141d326c9bf26e8f61f3fd19a53553b4ea4",
+      "typ": "plugins",
+      "slug": "famotime__siyuan-sou-easy__1972614",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\famotime__siyuan-sou-easy__1972614\\siyuan-sou-easy-19726141d326c9bf26e8f61f3fd19a53553b4ea4",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\famotime__siyuan-sou-easy__1972614",
+      "matchCount": 46,
+      "byRule": {
+        "rowID-keyword": 46
+      },
+      "matches": [
+        {
+          "file": "src/features/search-replace/attribute-view/search-candidate-policy.ts",
+          "line": 66,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-candidates.ts",
+          "line": 100,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-candidates.ts",
+          "line": 120,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-candidates.ts",
+          "line": 269,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 161,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 163,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 163,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 195,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 355,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-dom-candidates.ts",
+          "line": 362,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view/search-types.ts",
+          "line": 19,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view-search.ts",
+          "line": 113,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view-search.ts",
+          "line": 148,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view-search.ts",
+          "line": 148,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/attribute-view-search.ts",
+          "line": 154,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/editor/attribute-view.ts",
+          "line": 104,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/editor/attribute-view.ts",
+          "line": 261,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/search-replace/types.ts",
+          "line": 92,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-candidate-policy.test.ts",
+          "line": 44,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-candidate-policy.test.ts",
+          "line": 74,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-candidate-policy.test.ts",
+          "line": 84,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 141,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 290,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 290,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 292,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 293,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 294,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 295,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 296,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 297,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 508,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 626,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 626,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 632,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/attribute-view-search.test.ts",
+          "line": 638,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 187,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 307,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 369,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 439,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/current-block-highlight.test.ts",
+          "line": 495,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/store-context.test.ts",
+          "line": 1642,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/store-context.test.ts",
+          "line": 1642,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/store-context.test.ts",
+          "line": 1647,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/store-context.test.ts",
+          "line": 1652,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/store-context.test.ts",
+          "line": 1657,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/store-context.test.ts",
+          "line": 1662,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "FEUAZUR/notion-importer@a2490af9c164bc362ff3cc9c97bb95cbbc03c373",
+      "typ": "plugins",
+      "slug": "FEUAZUR__notion-importer__a2490af",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\FEUAZUR__notion-importer__a2490af\\notion-importer-a2490af9c164bc362ff3cc9c97bb95cbbc03c373",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\FEUAZUR__notion-importer__a2490af",
+      "matchCount": 3,
+      "byRule": {
+        "rowID-keyword": 3
+      },
+      "matches": [
+        {
+          "file": "src/libs/formats/notion/convert-to-md.ts",
+          "line": 3689,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/libs/formats/notion/convert-to-md.ts",
+          "line": 3689,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/libs/formats/notion/convert-to-md.ts",
+          "line": 3689,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "frostime/sy-f-misc@0b61be5dcb8114d22f864606ed7f5b79e959998d",
+      "typ": "plugins",
+      "slug": "frostime__sy-f-misc__0b61be5",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\frostime__sy-f-misc__0b61be5\\sy-f-misc-0b61be5dcb8114d22f864606ed7f5b79e959998d",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\frostime__sy-f-misc__0b61be5",
+      "matchCount": 10,
+      "byRule": {
+        "searchAttributeViewNonRelationKey": 2,
+        "av-setAttributeViewBlockAttr-rowID": 2,
+        "rowID-keyword": 5,
+        "refreshFiletree": 1
+      },
+      "matches": [
+        {
+          "file": "src/api/av.ts",
+          "line": 524,
+          "ruleId": "searchAttributeViewNonRelationKey",
+          "note": "移除 /api/av/searchAttributeViewNonRelationKey",
+          "match": "searchAttributeViewNonRelationKey"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 530,
+          "ruleId": "searchAttributeViewNonRelationKey",
+          "note": "移除 /api/av/searchAttributeViewNonRelationKey",
+          "match": "searchAttributeViewNonRelationKey"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 137,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 145,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 133,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 140,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 148,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 148,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 149,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/func/post-doc/core.ts",
+          "line": 213,
+          "ruleId": "refreshFiletree",
+          "note": "移除 /api/filetree/refreshFiletree",
+          "match": "refreshFiletree"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Glaube-TY/siyuan-douban@6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702",
+      "typ": "plugins",
+      "slug": "Glaube-TY__siyuan-douban__6cc7cfe",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Glaube-TY__siyuan-douban__6cc7cfe\\siyuan-douban-6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Glaube-TY__siyuan-douban__6cc7cfe",
+      "matchCount": 6,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 3,
+        "rowID-keyword": 3
+      },
+      "matches": [
+        {
+          "file": "src/utils/bookHandling/bindBookToNote.ts",
+          "line": 21,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/utils/bookHandling/bindBookToNote.ts",
+          "line": 24,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 362,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 487,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 337,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 490,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "HaoCeans/siyuan-toolbar-customizer@1ac8676b34e3e96c58c32d3dbffc475388974d1f",
+      "typ": "plugins",
+      "slug": "HaoCeans__siyuan-toolbar-customizer__1ac8676",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\HaoCeans__siyuan-toolbar-customizer__1ac8676\\siyuan-toolbar-customizer-1ac8676b34e3e96c58c32d3dbffc475388974d1f",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\HaoCeans__siyuan-toolbar-customizer__1ac8676",
+      "matchCount": 3,
+      "byRule": {
+        "system-reloadUI": 3
+      },
+      "matches": [
+        {
+          "file": "src/index.ts",
+          "line": 432,
+          "ruleId": "system-reloadUI",
+          "note": "移除 /api/system/reloadUI，改用 /api/ui/reloadUI",
+          "match": "'/api/system/reloadUI"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 861,
+          "ruleId": "system-reloadUI",
+          "note": "移除 /api/system/reloadUI，改用 /api/ui/reloadUI",
+          "match": "'/api/system/reloadUI"
+        },
+        {
+          "file": "src/settings/desktop.ts",
+          "line": 747,
+          "ruleId": "system-reloadUI",
+          "note": "移除 /api/system/reloadUI，改用 /api/ui/reloadUI",
+          "match": "'/api/system/reloadUI"
+        }
+      ]
+    },
+    {
+      "repoUrl": "HowcanoeWang/siyuan-plugin-background-cover@3e383bb28c21b6427a70c61fedb220763427c4ef",
+      "typ": "plugins",
+      "slug": "HowcanoeWang__siyuan-plugin-background-cover__3e383bb",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\HowcanoeWang__siyuan-plugin-background-cover__3e383bb\\siyuan-plugin-background-cover-3e383bb28c21b6427a70c61fedb220763427c4ef",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\HowcanoeWang__siyuan-plugin-background-cover__3e383bb",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "src/utils/api.ts",
+          "line": 331,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "hqweay/siyuan-hqweay-go@190adb71d9e9366d63543a9d3c9db0c33bb2a47a",
+      "typ": "plugins",
+      "slug": "hqweay__siyuan-hqweay-go__190adb7",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\hqweay__siyuan-hqweay-go__190adb7\\siyuan-hqweay-go-190adb71d9e9366d63543a9d3c9db0c33bb2a47a",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\hqweay__siyuan-hqweay-go__190adb7",
+      "matchCount": 2,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 1,
+        "rowID-keyword": 1
+      },
+      "matches": [
+        {
+          "file": "src/myscripts/dbUtil.ts",
+          "line": 119,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/myscripts/dbUtil.ts",
+          "line": 102,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "IAliceBobI/sy-progressive-plugin@ff3c33143ede828471f3c99afd7eab9bd7175c9a",
+      "typ": "plugins",
+      "slug": "IAliceBobI__sy-progressive-plugin__ff3c331",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\IAliceBobI__sy-progressive-plugin__ff3c331\\sy-progressive-plugin-ff3c33143ede828471f3c99afd7eab9bd7175c9a",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\IAliceBobI__sy-progressive-plugin__ff3c331",
+      "matchCount": 4,
+      "byRule": {
+        "rowID-keyword": 4
+      },
+      "matches": [
+        {
+          "file": "sy-tomato-plugin/src/libs/gconst.ts",
+          "line": 212,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "sy-tomato-plugin/src/libs/utils.ts",
+          "line": 1749,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "sy-tomato-plugin/src/types/siyuan.d.ts",
+          "line": 612,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "sy-tomato-plugin/src/types/utils.d.ts",
+          "line": 560,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "InEase/siyuan-attributes-panel@48ece4f7268620e49bb2254794e662c099d4d74c",
+      "typ": "plugins",
+      "slug": "InEase__siyuan-attributes-panel__48ece4f",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\InEase__siyuan-attributes-panel__48ece4f\\SiYuan-Attributes-Panel-48ece4f7268620e49bb2254794e662c099d4d74c",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\InEase__siyuan-attributes-panel__48ece4f",
+      "matchCount": 16,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 5,
+        "rowID-keyword": 11
+      },
+      "matches": [
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 139,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 159,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 177,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 204,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 235,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 98,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 144,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 144,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 164,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 164,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 182,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 182,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 209,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 209,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 240,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/DbRow.vue",
+          "line": 240,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Lizhen0628/siyuan-ai@3a18996dab692257f984996683b0b978b38c2685",
+      "typ": "plugins",
+      "slug": "Lizhen0628__siyuan-ai__3a18996",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Lizhen0628__siyuan-ai__3a18996\\siyuan-ai-3a18996dab692257f984996683b0b978b38c2685",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Lizhen0628__siyuan-ai__3a18996",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "lk251066/siyuan-copilot-codex@0cd011626c54069fafcaae63b82315bf631c634b",
+      "typ": "plugins",
+      "slug": "lk251066__siyuan-copilot-codex__0cd0116",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\lk251066__siyuan-copilot-codex__0cd0116\\siyuan-copilot-codex-0cd011626c54069fafcaae63b82315bf631c634b",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\lk251066__siyuan-copilot-codex__0cd0116",
+      "matchCount": 15,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 5,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 5,
+        "rowID-keyword": 5
+      },
+      "matches": [
+        {
+          "file": "mcp/siyuan-mcp/index.cjs",
+          "line": 1487,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "mcp/siyuan-mcp/index.cjs",
+          "line": 1494,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 750,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 757,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 766,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 771,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 747,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 766,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 30,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 1699,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 31,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 1708,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 966,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 981,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/index.ts",
+          "line": 986,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "loonghfut/siyuan-database-display@3432878abe41b4511cd1b1031e426573056db64e",
+      "typ": "plugins",
+      "slug": "loonghfut__siyuan-database-display__3432878",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\loonghfut__siyuan-database-display__3432878\\siyuan-database-display-3432878abe41b4511cd1b1031e426573056db64e",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\loonghfut__siyuan-database-display__3432878",
+      "matchCount": 23,
+      "byRule": {
+        "rowID-keyword": 20,
+        "searchAttributeViewNonRelationKey": 1,
+        "av-setAttributeViewBlockAttr-rowID": 1,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 1
+      },
+      "matches": [
+        {
+          "file": "src/db_interface.ts",
+          "line": 440,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_interface.ts",
+          "line": 444,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 425,
+          "ruleId": "searchAttributeViewNonRelationKey",
+          "note": "移除 /api/av/searchAttributeViewNonRelationKey",
+          "match": "searchAttributeViewNonRelationKey"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 603,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 869,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 586,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 832,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 833,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 842,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 852,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 853,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 854,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 856,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 857,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 863,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 884,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 892,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 902,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 902,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 903,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 904,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 906,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/db_pro.ts",
+          "line": 1036,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "LunaNorth/siyuan-deco@f6bb5e5ace132fdb77d3c063bc5f9051042bca40",
+      "typ": "plugins",
+      "slug": "LunaNorth__siyuan-deco__f6bb5e5",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\LunaNorth__siyuan-deco__f6bb5e5\\siyuan-deco-f6bb5e5ace132fdb77d3c063bc5f9051042bca40",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\LunaNorth__siyuan-deco__f6bb5e5",
+      "matchCount": 1,
+      "byRule": {
+        "attr-resetBlockAttrs": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 4377,
+          "ruleId": "attr-resetBlockAttrs",
+          "note": "移除 /api/attr/resetBlockAttrs",
+          "match": "resetBlockAttrs"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Macavity/siyuan-database-properties-panel@e88ca1b843eac572bd2ed7ac8737661adeafde5e",
+      "typ": "plugins",
+      "slug": "Macavity__siyuan-database-properties-panel__e88ca1b",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Macavity__siyuan-database-properties-panel__e88ca1b\\siyuan-database-properties-panel-e88ca1b843eac572bd2ed7ac8737661adeafde5e",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Macavity__siyuan-database-properties-panel__e88ca1b",
+      "matchCount": 21,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 9,
+        "rowID-keyword": 12
+      },
+      "matches": [
+        {
+          "file": "src/api.ts",
+          "line": 316,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 328,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 303,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 313,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 319,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 325,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/components/AttributeViewValue.vue",
+          "line": 11,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/AttributeViewValue.vue",
+          "line": 29,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/AttributeViewValue.vue",
+          "line": 38,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/AttributeViewValue.vue",
+          "line": 45,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/AttributeViewValue.vue",
+          "line": 52,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/AttributeViewValue.vue",
+          "line": 59,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/components/AttributeViewValue.vue",
+          "line": 67,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 96,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 109,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 110,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 110,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 115,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 115,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/PluginPanel.vue",
+          "line": 61,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/PluginPanel.vue",
+          "line": 66,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "notesynchelper/siyuan-notehelper@76f7a18ad1ae59b77cccf13d52d3781e9499a022",
+      "typ": "plugins",
+      "slug": "notesynchelper__siyuan-notehelper__76f7a18",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\notesynchelper__siyuan-notehelper__76f7a18\\siyuan-notehelper-76f7a18ad1ae59b77cccf13d52d3781e9499a022",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\notesynchelper__siyuan-notehelper__76f7a18",
+      "matchCount": 4,
+      "byRule": {
+        "refreshFiletree": 4
+      },
+      "matches": [
+        {
+          "file": "src/sync/syncManager.ts",
+          "line": 171,
+          "ruleId": "refreshFiletree",
+          "note": "移除 /api/filetree/refreshFiletree",
+          "match": "refreshFiletree"
+        },
+        {
+          "file": "src/sync/syncManager.ts",
+          "line": 258,
+          "ruleId": "refreshFiletree",
+          "note": "移除 /api/filetree/refreshFiletree",
+          "match": "refreshFiletree"
+        },
+        {
+          "file": "src/sync/syncManager.ts",
+          "line": 263,
+          "ruleId": "refreshFiletree",
+          "note": "移除 /api/filetree/refreshFiletree",
+          "match": "refreshFiletree"
+        },
+        {
+          "file": "src/sync/syncManager.ts",
+          "line": 282,
+          "ruleId": "refreshFiletree",
+          "note": "移除 /api/filetree/refreshFiletree",
+          "match": "refreshFiletree"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Szerelem0617/siyuan-plugins-index@b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422",
+      "typ": "plugins",
+      "slug": "Szerelem0617__siyuan-plugins-index__b5e6e99",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Szerelem0617__siyuan-plugins-index__b5e6e99\\siyuan-plugins-index-b5e6e99c7f75d9ff514a0c890bd9cf6bec26b422",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Szerelem0617__siyuan-plugins-index__b5e6e99",
+      "matchCount": 39,
+      "byRule": {
+        "av-batchSetAttributeViewBlockAttrs-rowID": 7,
+        "rowID-keyword": 32
+      },
+      "matches": [
+        {
+          "file": "src/features/command/construct-dir.ts",
+          "line": 102,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/features/command/construct-dir.ts",
+          "line": 154,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 130,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 150,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 161,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 173,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 179,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 204,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 255,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 260,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 265,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 270,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/events.ts",
+          "line": 285,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/batch-update.ts",
+          "line": 36,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 103,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 105,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 109,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 131,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 131,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 150,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 165,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 175,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 195,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 202,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 275,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 312,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/special/special-handlers.ts",
+          "line": 388,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/sync/attribute-sync.ts",
+          "line": 154,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/features/data/attribute-view/sync/attribute-sync.ts",
+          "line": 9,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/sync/attribute-sync.ts",
+          "line": 11,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/sync/attribute-sync.ts",
+          "line": 21,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/attribute-view/sync/attribute-sync.ts",
+          "line": 21,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/data/av-setting/db-config.ts",
+          "line": 97,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/features/data/av-setting/supertag.ts",
+          "line": 269,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/features/data/list/create-db.ts",
+          "line": 641,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/features/sqlite/sqlite-manager.ts",
+          "line": 88,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/sqlite/sqlite-manager.ts",
+          "line": 116,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/sqlite/sqlite-manager.ts",
+          "line": 135,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/features/sqlite/sqlite-manager.ts",
+          "line": 191,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "TCOTC/install-package@3d8388ba7af59fc6ecfa4ea182c78a141b866ba9",
+      "typ": "plugins",
+      "slug": "TCOTC__install-package__3d8388b",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\TCOTC__install-package__3d8388b\\install-package-3d8388ba7af59fc6ecfa4ea182c78a141b866ba9",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\TCOTC__install-package__3d8388b",
+      "matchCount": 3,
+      "byRule": {
+        "system-reloadUI": 3
+      },
+      "matches": [
+        {
+          "file": "src/index.ts",
+          "line": 1061,
+          "ruleId": "system-reloadUI",
+          "note": "移除 /api/system/reloadUI，改用 /api/ui/reloadUI",
+          "match": "'/api/system/reloadUI"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 1134,
+          "ruleId": "system-reloadUI",
+          "note": "移除 /api/system/reloadUI，改用 /api/ui/reloadUI",
+          "match": "/api/system/reloadUI"
+        },
+        {
+          "file": "src/index.ts",
+          "line": 1135,
+          "ruleId": "system-reloadUI",
+          "note": "移除 /api/system/reloadUI，改用 /api/ui/reloadUI",
+          "match": "'/api/system/reloadUI"
+        }
+      ]
+    },
+    {
+      "repoUrl": "WingDr/siyuan-plugin-citation@fda43b4460b63bb0f917dff657033575f397a7f8",
+      "typ": "plugins",
+      "slug": "WingDr__siyuan-plugin-citation__fda43b4",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\WingDr__siyuan-plugin-citation__fda43b4\\siyuan-plugin-citation-fda43b4460b63bb0f917dff657033575f397a7f8",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\WingDr__siyuan-plugin-citation__fda43b4",
+      "matchCount": 5,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 2,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 3
+      },
+      "matches": [
+        {
+          "file": "src/api/kernel-api.ts",
+          "line": 491,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api/kernel-api.ts",
+          "line": 492,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api/kernel-api.ts",
+          "line": 500,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/api/kernel-api.ts",
+          "line": 501,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/references/literatureNote.ts",
+          "line": 299,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        }
+      ]
+    },
+    {
+      "repoUrl": "xueweizhong/siyuan-plugin-kanban-archiver@52a9db72baef252830fe5fbfd18864dacfa6497d",
+      "typ": "plugins",
+      "slug": "xueweizhong__siyuan-plugin-kanban-archiver__52a9db7",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\xueweizhong__siyuan-plugin-kanban-archiver__52a9db7\\siyuan-plugin-kanban-archiver-52a9db72baef252830fe5fbfd18864dacfa6497d",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\xueweizhong__siyuan-plugin-kanban-archiver__52a9db7",
+      "matchCount": 9,
+      "byRule": {
+        "av-setAttributeViewBlockAttr-rowID": 5,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 2,
+        "rowID-keyword": 2
+      },
+      "matches": [
+        {
+          "file": "src/api/kanban.ts",
+          "line": 1,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api/kanban.ts",
+          "line": 135,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api/kanban.ts",
+          "line": 202,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 709,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 716,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 725,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 730,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 706,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api.ts",
+          "line": 725,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "yangmingyuan380/siyuan-plugin-task-management@096c43673f102f4ad386794324b973115e7d10ef",
+      "typ": "plugins",
+      "slug": "yangmingyuan380__siyuan-plugin-task-management__096c436",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\yangmingyuan380__siyuan-plugin-task-management__096c436\\siyuan-plugin-task-management-096c43673f102f4ad386794324b973115e7d10ef",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\yangmingyuan380__siyuan-plugin-task-management__096c436",
+      "matchCount": 4,
+      "byRule": {
+        "rowID-keyword": 4
+      },
+      "matches": [
+        {
+          "file": "src/services/databaseService.ts",
+          "line": 390,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/services/databaseService.ts",
+          "line": 451,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/services/databaseService.ts",
+          "line": 484,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/services/databaseService.ts",
+          "line": 513,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "yangtaihong59/siyuan-plugins-mcp-sisyphus@cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c",
+      "typ": "plugins",
+      "slug": "yangtaihong59__siyuan-plugins-mcp-sisyphus__cea8c46",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus__cea8c46\\siyuan-plugins-mcp-sisyphus-cea8c46ccdd85b6f47dcf5e4f27bb84fe92e264c",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\yangtaihong59__siyuan-plugins-mcp-sisyphus__cea8c46",
+      "matchCount": 161,
+      "byRule": {
+        "rowID-keyword": 144,
+        "av-setAttributeViewBlockAttr-rowID": 10,
+        "av-batchSetAttributeViewBlockAttrs-rowID": 7
+      },
+      "matches": [
+        {
+          "file": "scripts/analyze-description-tokens.ts",
+          "line": 159,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "scripts/analyze-description-tokens.ts",
+          "line": 163,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "scripts/analyze-description-tokens.ts",
+          "line": 163,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 103,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 112,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 115,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/api/av.ts",
+          "line": 120,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "src/core/help.ts",
+          "line": 63,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/help.ts",
+          "line": 167,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/help.ts",
+          "line": 167,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/help.ts",
+          "line": 167,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/help.ts",
+          "line": 171,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/help.ts",
+          "line": 171,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/help.ts",
+          "line": 171,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/types.ts",
+          "line": 671,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/types.ts",
+          "line": 763,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/types.ts",
+          "line": 768,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/types.ts",
+          "line": 780,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/types.ts",
+          "line": 781,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/core/types.ts",
+          "line": 781,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 56,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 69,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 148,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 180,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 181,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 183,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 185,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 186,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 197,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 203,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 203,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 204,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 206,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 207,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 211,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 214,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 215,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 266,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 278,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 286,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 293,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 296,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 302,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 310,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 318,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 348,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 350,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 359,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 361,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 365,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 365,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 375,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 377,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 392,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 394,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 398,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 398,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 408,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 410,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 423,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 425,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 427,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 885,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 890,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 970,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 970,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1182,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1190,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1213,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1225,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1225,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1336,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1336,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1358,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1366,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1366,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1367,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1377,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1377,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1386,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1386,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/handlers.ts",
+          "line": 1387,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "src/tools/av/index.ts",
+          "line": 36,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 31,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 80,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 344,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 388,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1183,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 32,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 79,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1273,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1820,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 183,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 194,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 212,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 235,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 248,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 267,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 291,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 303,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 321,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 338,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 351,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 353,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 356,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 356,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 361,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 382,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 395,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 397,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 400,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 400,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 432,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 442,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 456,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 486,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 497,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 509,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 533,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 601,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 664,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 665,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1170,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1263,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1354,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1355,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1421,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1483,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1540,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1588,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1683,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1684,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1694,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1706,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1752,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1753,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1764,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1776,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1815,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1816,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1827,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1829,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1833,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 1833,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/av.test.ts",
+          "line": 2710,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 57,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 151,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 177,
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "note": "setAttributeViewBlockAttr 移除 rowID 参数",
+          "match": "setAttributeViewBlockAttr"
+        },
+        {
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 58,
+          "ruleId": "av-batchSetAttributeViewBlockAttrs-rowID",
+          "note": "batchSetAttributeViewBlockAttrs 移除 rowID 参数",
+          "match": "batchSetAttributeViewBlockAttrs"
+        },
+        {
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 355,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/ui-refresh.test.ts",
+          "line": 427,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 16,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 18,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 18,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 19,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 20,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 27,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 29,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 33,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 35,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "tests/unit/tools/validation.test.ts",
+          "line": 35,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-custom-block@0b44cad3eee9ba9b171ec79aa7a791cb891d6e27",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-custom-block__0b44cad",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-custom-block__0b44cad\\siyuan-plugin-custom-block-0b44cad3eee9ba9b171ec79aa7a791cb891d6e27",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-custom-block__0b44cad",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-custom-fonts@698960959902f0a40fc3334f8f42f33ae6b082a5",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-custom-fonts__6989609",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-custom-fonts__6989609\\siyuan-plugin-custom-fonts-698960959902f0a40fc3334f8f42f33ae6b082a5",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-custom-fonts__6989609",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-inbox@b29aef3b4eb9557b1047300ef5a0b4c1b8c6cd42",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-inbox__b29aef3",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-inbox__b29aef3\\siyuan-plugin-inbox-b29aef3b4eb9557b1047300ef5a0b4c1b8c6cd42",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-inbox__b29aef3",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "assets/inbox-aHbzAbC0.js",
+          "line": 39,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "index.js",
+          "line": 15,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-jupyter-client@4a93ba6a384162b79e520871f776702346b7d8d8",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-jupyter-client__4a93ba6",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-jupyter-client__4a93ba6\\siyuan-plugin-jupyter-client-4a93ba6a384162b79e520871f776702346b7d8d8",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-jupyter-client__4a93ba6",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 281,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "workers/jupyter.js",
+          "line": 2973,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-keepass@361f318cd2cb89f25fee2f42e318aadc8d9c0bdb",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-keepass__361f318",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-keepass__361f318\\siyuan-plugin-keepass-361f318cd2cb89f25fee2f42e318aadc8d9c0bdb",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-keepass__361f318",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "keeweb/plugins/siyuan/plugin.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-monaco-editor@f1f3beabe29993fdb061f097788483bf009afdf5",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-monaco-editor__f1f3bea",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-monaco-editor__f1f3bea\\siyuan-plugin-monaco-editor-f1f3beabe29993fdb061f097788483bf009afdf5",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-monaco-editor__f1f3bea",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "assets/vditor-CIzTyJV1.js",
+          "line": 279,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "index.js",
+          "line": 5211,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-typewriter@cbc6ec85d42567ad5db1df67007f669ba478a339",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-typewriter__cbc6ec8",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-typewriter__cbc6ec8\\siyuan-plugin-typewriter-cbc6ec85d42567ad5db1df67007f669ba478a339",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-typewriter__cbc6ec8",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 6,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-wakatime@20572b49bd184572571f4c58364b037a34638dd1",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-wakatime__20572b4",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-wakatime__20572b4\\siyuan-plugin-wakatime-20572b49bd184572571f4c58364b037a34638dd1",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-wakatime__20572b4",
+      "matchCount": 2,
+      "byRule": {
+        "storage-setLocalStorage": 2
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 142,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        },
+        {
+          "file": "workers/wakatime.js",
+          "line": 3021,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "Zuoqiu-Yingyi/siyuan-plugin-webview@ab5943973dfcea9d30f7abfab98ea33f2e28befd",
+      "typ": "plugins",
+      "slug": "Zuoqiu-Yingyi__siyuan-plugin-webview__ab59439",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-webview__ab59439\\siyuan-plugin-webview-ab5943973dfcea9d30f7abfab98ea33f2e28befd",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\plugins\\Zuoqiu-Yingyi__siyuan-plugin-webview__ab59439",
+      "matchCount": 1,
+      "byRule": {
+        "storage-setLocalStorage": 1
+      },
+      "matches": [
+        {
+          "file": "index.js",
+          "line": 5,
+          "ruleId": "storage-setLocalStorage",
+          "note": "移除 /api/storage/setLocalStorage（勿与 setLocalStorageVal 混淆）",
+          "match": "\"/api/storage/setLocalStorage\""
+        }
+      ]
+    },
+    {
+      "repoUrl": "BryceAndJuly/Whiteboard@a649873020f7e0db26f168ca858fa00e8d883acc",
+      "typ": "widgets",
+      "slug": "BryceAndJuly__Whiteboard__a649873",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\widgets\\BryceAndJuly__Whiteboard__a649873\\Whiteboard-a649873020f7e0db26f168ca858fa00e8d883acc",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\widgets\\BryceAndJuly__Whiteboard__a649873",
+      "matchCount": 3,
+      "byRule": {
+        "rowID-keyword": 3
+      },
+      "matches": [
+        {
+          "file": "theme/config.js",
+          "line": 521,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "theme/config.js",
+          "line": 523,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        },
+        {
+          "file": "theme/config.js",
+          "line": 526,
+          "ruleId": "rowID-keyword",
+          "note": "若命中 rowID 且同文件或邻近命中上述 av 接口，需人工确认是否传 rowID",
+          "match": "rowID"
+        }
+      ]
+    },
+    {
+      "repoUrl": "hito0512/DynamicTodo@80269ce5923cbe5319365cd56df93530db635573",
+      "typ": "widgets",
+      "slug": "hito0512__DynamicTodo__80269ce",
+      "innerRoot": "D:\\CodeProjects\\apis-breaking-changes\\sources\\widgets\\hito0512__DynamicTodo__80269ce\\DynamicTodo-80269ce5923cbe5319365cd56df93530db635573",
+      "extractDir": "D:\\CodeProjects\\apis-breaking-changes\\sources\\widgets\\hito0512__DynamicTodo__80269ce",
+      "matchCount": 2,
+      "byRule": {
+        "refreshFiletree": 2
+      },
+      "matches": [
+        {
+          "file": "script/api.js",
+          "line": 1,
+          "ruleId": "refreshFiletree",
+          "note": "移除 /api/filetree/refreshFiletree",
+          "match": "refreshFiletree"
+        },
+        {
+          "file": "script/api.js",
+          "line": 1,
+          "ruleId": "refreshFiletree",
+          "note": "移除 /api/filetree/refreshFiletree",
+          "match": "refreshFiletree"
+        }
+      ]
+    }
+  ]
+}

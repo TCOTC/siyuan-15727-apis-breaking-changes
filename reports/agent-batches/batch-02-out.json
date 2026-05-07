@@ -1,0 +1,163 @@
+{
+  "issue": "https://github.com/siyuan-note/siyuan/issues/15727",
+  "packages": [
+    {
+      "repoUrl": "Glaube-TY/siyuan-douban@6cc7cfe805ed037a38b3b2196b3fc2cbe2a64702",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/utils/bookHandling/bindBookToNote.ts",
+          "line": 21,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "await fetchSyncPost('/api/av/setAttributeViewBlockAttr', {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/utils/bookHandling/bindBookToNote.ts",
+          "line": 24,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "\"rowID\": blockID,"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 337,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "rowID: blockID,"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 362,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "await fetchSyncPost(\"/api/av/setAttributeViewBlockAttr\", updatePayload);"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 487,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "await fetchSyncPost(\"/api/av/setAttributeViewBlockAttr\", {"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/utils/weread/addWereadMpAccounts.ts",
+          "line": 490,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "rowID: blockID,"
+        }
+      ]
+    },
+    {
+      "repoUrl": "HaoCeans/siyuan-toolbar-customizer@1ac8676b34e3e96c58c32d3dbffc475388974d1f",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "system-reloadUI",
+          "confirmed": true,
+          "file": "src/index.ts",
+          "line": 432,
+          "reason": "仍调用已移除的 /api/system/reloadUI",
+          "snippet": "fetchSyncPost('/api/system/reloadUI', {})"
+        },
+        {
+          "ruleId": "system-reloadUI",
+          "confirmed": true,
+          "file": "src/index.ts",
+          "line": 861,
+          "reason": "仍调用已移除的 /api/system/reloadUI",
+          "snippet": "await fetchSyncPost('/api/system/reloadUI', {})"
+        },
+        {
+          "ruleId": "system-reloadUI",
+          "confirmed": true,
+          "file": "src/settings/desktop.ts",
+          "line": 747,
+          "reason": "仍调用已移除的 /api/system/reloadUI",
+          "snippet": "await fetchSyncPost('/api/system/reloadUI', {})"
+        }
+      ]
+    },
+    {
+      "repoUrl": "HowcanoeWang/siyuan-plugin-background-cover@3e383bb28c21b6427a70c61fedb220763427c4ef",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "storage-setLocalStorage",
+          "confirmed": true,
+          "file": "src/utils/api.ts",
+          "line": 331,
+          "reason": "构建产物或路由表中包含已移除的 setLocalStorage 接口路径",
+          "snippet": "const setResponse = await this.siyuanRequest(\"/api/storage/setLocalStorage\", {"
+        }
+      ]
+    },
+    {
+      "repoUrl": "hqweay/siyuan-hqweay-go@190adb71d9e9366d63543a9d3c9db0c33bb2a47a",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": true,
+          "file": "src/myscripts/dbUtil.ts",
+          "line": 102,
+          "reason": "请求或组件载荷含 rowID，与 AV 接口同行",
+          "snippet": "rowID: this._getRowIdByBlockId(blockId),"
+        },
+        {
+          "ruleId": "av-setAttributeViewBlockAttr-rowID",
+          "confirmed": true,
+          "file": "src/myscripts/dbUtil.ts",
+          "line": 119,
+          "reason": "与 setAttributeViewBlockAttr 相关，需关注 rowID 迁移",
+          "snippet": "\"/api/av/setAttributeViewBlockAttr\","
+        }
+      ]
+    },
+    {
+      "repoUrl": "IAliceBobI/sy-progressive-plugin@ff3c33143ede828471f3c99afd7eab9bd7175c9a",
+      "typ": "plugins",
+      "findings": [
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "sy-tomato-plugin/src/libs/gconst.ts",
+          "line": 212,
+          "reason": "类型/接口定义中的 rowID，非 set/batch HTTP 载荷",
+          "snippet": "rowID: string;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "sy-tomato-plugin/src/libs/utils.ts",
+          "line": 1749,
+          "reason": "rowID 出现与 AV REST 参数无直接构造关系",
+          "snippet": "op.rowID = arg.rowID_BlockID;"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "sy-tomato-plugin/src/types/siyuan.d.ts",
+          "line": 612,
+          "reason": "声明文件中的结构字段，非运行时 HTTP 请求",
+          "snippet": "rowID?: string // updateAttrViewCell 专享"
+        },
+        {
+          "ruleId": "rowID-keyword",
+          "confirmed": false,
+          "file": "sy-tomato-plugin/src/types/utils.d.ts",
+          "line": 560,
+          "reason": "声明文件中的结构字段，非运行时 HTTP 请求",
+          "snippet": "rowID: string;"
+        }
+      ]
+    }
+  ]
+}
